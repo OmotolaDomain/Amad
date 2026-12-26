@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:12:53Z",
+  "updated": "2026-12-26T11:40:42Z",
   "items": [
     {
       "id": "dc344ab00203",
@@ -7,7 +7,7 @@
       "title": "Pricing to win in corporate and commercial banking",
       "link": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "When pricing is done well, it can deepen relationships, improve profitability, and help support a bank’s growth strategy."
     },
     {
@@ -16,7 +16,7 @@
       "title": "Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies",
       "link": "https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how future-back thinking and tackling uncertainty have led to the formation of 130-plus new companies."
     },
     {
@@ -25,7 +25,7 @@
       "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
       "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy built around a unique advantage they can escalate."
     },
     {
@@ -34,17 +34,8 @@
       "title": "The trust imperative: Getting AI-era financial metrics right",
       "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts, and CFOs need to know."
-    },
-    {
-      "id": "b9a4857eba8b",
-      "topic": "executive",
-      "title": "How Visma is building a software business for the AI era",
-      "link": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
-      "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
-      "summary": "What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an organization ready for change."
     },
     {
       "id": "7bc15f0d73cb",
@@ -52,8 +43,17 @@
       "title": "A new way to forecast and shape the future",
       "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes."
+    },
+    {
+      "id": "b9a4857eba8b",
+      "topic": "executive",
+      "title": "How Visma is building a software business for the AI era",
+      "link": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
+      "source": "McKinsey Insights",
+      "published": "2026-12-26T11:40:42Z",
+      "summary": "What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an organization ready for change."
     },
     {
       "id": "458051169c37",
@@ -61,7 +61,7 @@
       "title": "Brian G. Donley, MD, on inspiring purpose and embracing innovation",
       "link": "https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "Brian G. Donley, MD, president and CEO of NewYork-Presbyterian, discusses how building a culture of continuous learning and unabashed creativity leads to better ideas and patient outcomes."
     },
     {
@@ -70,7 +70,7 @@
       "title": "Scaling agentic AI across the healthcare revenue cycle",
       "link": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control."
     },
     {
@@ -79,7 +79,7 @@
       "title": "Supply chain resilience in a semiconductor-powered world",
       "link": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage."
     },
     {
@@ -88,7 +88,7 @@
       "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
       "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the business, which operates like a venture firm inside Salesforce, uses AI to help sales teams spend more time with customers."
     },
     {
@@ -97,7 +97,7 @@
       "title": "The future of marketing: Unlocking enterprise growth with AI",
       "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools."
     },
     {
@@ -106,17 +106,8 @@
       "title": "The next phase of AI infrastructure",
       "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers."
-    },
-    {
-      "id": "a81217102a87",
-      "topic": "executive",
-      "title": "M3 CEO Itaru Tanimura: A philosophy of continuous challenge",
-      "link": "https://www.mckinsey.com/featured-insights/future-of-asia/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge",
-      "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
-      "summary": "Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3."
     },
     {
       "id": "c466907a27e2",
@@ -124,8 +115,17 @@
       "title": "‘You can’t outwork this job’: Nitin Nohria on the reality of being CEO",
       "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/you-cant-outwork-this-job-nitin-nohria-on-the-reality-of-being-ceo",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "The former dean of Harvard Business School shares several disciplines for finding success at the top, including firing yourself every three years and writing your retirement speech on day one."
+    },
+    {
+      "id": "a81217102a87",
+      "topic": "executive",
+      "title": "M3 CEO Itaru Tanimura: A philosophy of continuous challenge",
+      "link": "https://www.mckinsey.com/featured-insights/future-of-asia/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge",
+      "source": "McKinsey Insights",
+      "published": "2026-12-26T11:40:42Z",
+      "summary": "Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3."
     },
     {
       "id": "f308c92456de",
@@ -133,7 +133,7 @@
       "title": "Where physical and digital AI meet: A talk with Trimble CEO Rob Painter",
       "link": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "The leader reflects on his company’s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is designed and constructed."
     },
     {
@@ -142,7 +142,7 @@
       "title": "More than machines: Building community on the gym floor",
       "link": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why his executives spend time in the field and what that’s taught him about keeping people engaged."
     },
     {
@@ -151,7 +151,7 @@
       "title": "‘Guardrails before scale’ key to speed in agentic software development",
       "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native governance, and machine-speed guardrails."
     },
     {
@@ -160,7 +160,7 @@
       "title": "The new CPG growth equation: Global scale, local relevance",
       "link": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "As discovery moves from the shelf to social feeds and AI platforms, local brands are outcompeting global CPG companies on relevance. Learning from three types of local winners, and from one global CEO’s perspective, can help incumbents fight back."
     },
     {
@@ -169,8 +169,125 @@
       "title": "2026: Overall top ten insights",
       "link": "https://www.mckinsey.com/featured-insights/year-in-review/year-in-insights",
       "source": "McKinsey Insights",
-      "published": "2026-12-25T12:12:53Z",
+      "published": "2026-12-26T11:40:42Z",
       "summary": "McKinsey’s most-read insights of 2026 reveal where AI creates real value—and how leadership adapted to make it happen."
+    },
+    {
+      "id": "03d7528642f2",
+      "topic": "branding",
+      "title": "Almanak",
+      "link": "https://seths.blog/2026/12/almanak/",
+      "source": "Seth's Blog",
+      "published": "2026-12-26T10:03:00Z",
+      "summary": "Today, I’m sharing Almanak | Seth Godin, a collection of 365 riffs and rants, one for every day of the year. They’re all linked to one another, so you can click back and forth and around–like a page a day calendar, but easier to carry. I’ve been making almanacs for decades. They…"
+    },
+    {
+      "id": "401fc1340e04",
+      "topic": "branding",
+      "title": "138 Govt Officers Told to Delete Social Media Accounts",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOHJhekRRSVR2eEFONGdDR3JqRG81LUctU0pGWC1pMjhMRUtYN3U1N0pyQjhFYWllQU0xY0pQWW9aaVlUWjZRWUgyRmFudV9VUUh6aWpmYy1zZFFycVRNclBpelN2WWVNX1ZfaFUwX1dBY2xPVl9mM3BHeG5JU2lDMmRvN29qT21UemxleEktWjNzdGdi0gGaAUFVX3lxTFBEX3c0T3J2cnRfVlRQSW5iMzRQd2tVU0lfaXQ5blRGdjNnUnplTzc0Ulhtc1d0UzI5MEpTTE4tRnBkV09aMm5aWDRsSTdXSFZuSE54Nk1CM0swX1BiRy1tYW9nVmVLckhRdG5rbFJJTl9wanpRMUZUVUM5Mjk2QlJvLXdnNUYwU3YwaDY1cG5UYVFtcVgyQWdzZmc?oc=5",
+      "source": "ProPakistani",
+      "published": "2026-12-26T08:35:29Z",
+      "summary": ""
+    },
+    {
+      "id": "aa32cb91fb1f",
+      "topic": "branding",
+      "title": "Top 10 Best Packaging Design Agencies In India In 2027",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjh2dlRESjNGMEZ5aDRkRllEdUlYcHdhOGVTOE9Icnl2WkZ4M1hXZ1E2OGpMdTJ5NEhFTUxDNEhnUGRpUHZRNjhyZUNHLXJPay14YUcyM3Q5cG9oVnFoRDRuc2swSGwxWWNKdTFMVXdMRDI5ZjNleFc2TU5zT011UWxka3ZPQllVSy01OU5JYk85S0tP?oc=5",
+      "source": "Inventiva",
+      "published": "2026-12-26T08:13:53Z",
+      "summary": ""
+    },
+    {
+      "id": "7de6ae49993f",
+      "topic": "branding",
+      "title": "Seventy Seven Entertainment appoints Dipti Singh as Conceptualizer",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcTNFR3hzSDdoRnFha1dHdnhMenBnajBZY243dHluWENSVzBkcmJOQW85S2R6VmZ0VVRlUWpnX1dJZE9MYjRheDFpQnZ3S3I4N1AwSHBRZnVZb1hPVVR1Vkc3WHpCdVo4N2VJdHRCRy1vRWxiSjAyaXpDUllqTms5Uk9tTDc4SEJwMnFHZ0o3UkRXS2p6dG11QVZXNnd0c3ZjOW1CTEdTcjNSb2VPb3h0cnI1aDRRRkJoYzgyUXV3bU9ocjBEVksxWjh3?oc=5",
+      "source": "Exchange4Media",
+      "published": "2026-12-26T05:20:48Z",
+      "summary": ""
+    },
+    {
+      "id": "fe6819b5f715",
+      "topic": "enterprise",
+      "title": "Kim Griffith Appointed as Vice President, Enterprise Sales Capabilities & Transformation at The Campbell’s Company",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQy0wRmZFMzRRdlRqS0xkVjlkcHgxLXBPNU9FTUhydjlIeFZkV3JnUkJZWHZVamh4eVpuQWhlMVk3QThkeGIzWFJ1S3RaRjhYNmczdS1aN2FCVmNqMzRPQTN6Z1pXT0RELWZ4OTNWVjVxTnNZNklJYl9ZOWdzTnBUUjB1UEhGZU1PTWFxVEFtMTFFZDctRHFVYi1KR1ozb0pVUkpyUlRfV1V1bEtkUGRNaGRQMTBEdHdWM2xIMVpjX2FfaHJUeVdseG9R?oc=5",
+      "source": "https://hrtoday.in/",
+      "published": "2026-12-26T05:07:58Z",
+      "summary": ""
+    },
+    {
+      "id": "06878bba0206",
+      "topic": "performance",
+      "title": "Kia India’s Second Growth Wave: From 45,000 Cars in 2019 to Over 3 Lakh in 2026",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQajBCOVRFWkRWVnlZOVgyN0Vuc0pJeTBOel9ZanNRMy1nUk9URnBtNDFmMGY3blI1b1hNbkF1Q016WXlfNEJxRUx2N1I2ODhvU0tHWDBFWmxhdVhJM3NFdDNnbF9zQ3ROUU9UYkJNTnFsMmlxd2F6d1czMHpSUjhGdkUtdVBjb0QzVkVqWTlVdk9YY1RBYzdVZGwtclV5eTNxVzFDV2N1RzZDMFJRWmZtZg?oc=5",
+      "source": "Autopunditz",
+      "published": "2026-12-26T05:00:12Z",
+      "summary": ""
+    },
+    {
+      "id": "515766c43e96",
+      "topic": "performance",
+      "title": "Rs 2 Lakh Off on Rs 16 Lakh EV; Rs 7 Lakh Off on Rs 23 Lakh EV",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVDNILWxzekdKcnE3UTJiQTVGVFVSUTh2eEVCd1FzYjBFTmR5SjBiSEpLVXp5dTdKdUd4Zi1QMHhDWU1Yc0YzVG5PZWdfX1ROU2RrM3BjQlZPNUVQYnF0M3pLWVZ4dldXbUNHUXByNW1XdC1ua1BDa05LNWtxNEJrTWJVNTR3RjNkZGhwQzJBb2NZQ1hpc0psNldWSHE3blhMR0dsSA?oc=5",
+      "source": "India Car News",
+      "published": "2026-12-26T02:49:42Z",
+      "summary": ""
+    },
+    {
+      "id": "2f89676b8f5e",
+      "topic": "accounts",
+      "title": "Chad Olds Takes on VP, Software & Services Role at NVIDIA",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRSl8yN3gzMnZ3ZTVtQzZjUF9jcVZ3QWtpRTNvbWd1MlcyTFJmVFJYRC1xYlBtbTNZSlVWaG9lMU50Q092aTJYbU1KR2d3QWVjX1V5djNKOEU1V0dBZVU4MmNZWmpfSERRTm1qZWhlQk13NVBmQ2dDZzFhdHNNV0k?oc=5",
+      "source": "https://hrtoday.in/",
+      "published": "2026-12-26T02:28:40Z",
+      "summary": ""
+    },
+    {
+      "id": "b77077ae9456",
+      "topic": "enterprise",
+      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVklfN1RXVXRjejlUdWhDX3ZJN3ZkZm9vcEpKM3lvTjNzc290UklHNW5mTklYY1BadVFqS1loWXNwZkRCMC1pZ0N4OGdOWUVLS1BRU2VRNTcwM2hKNzJnUS1Mb3NZc3VtdUR4LXVJcVlObnF2T0NySXhpS2JCZ3Zic19XSGtpZ2diY2Z4dTVMRzlLQmpuRWozNWU3VTk4TFR1cWdya0F6TkJKMUplMUR1Wkhn?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-25T21:44:00Z",
+      "summary": ""
+    },
+    {
+      "id": "22925dfa6be3",
+      "topic": "strategy",
+      "title": "CRA’s New Small-Business Strategy Signals a Major Service Modernisation Drive",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQXzBnUDRKSlh3a0Z2LWRLd3kwM0tYSHRqdGdXendlbzV1LXJhd21yRVhNSWNTRDFvaXNwTUE4VDVjeUVSQ1BVRThNRmI0aWN0dm1UV2RsNzQ2U1JIRi14eXNEZzRhYXBFbURseHlrNmx0MkNld2dGMUd3V0QtQ1NkTkNFQkVrMFVqeGxnQWtYWHYtMGxjVHppbURBYXZXQVZQMXJlaTlLckhhSkJVVGFmcEZldG4yOWROLXc?oc=5",
+      "source": "kalkine.ca",
+      "published": "2026-12-25T15:15:00Z",
+      "summary": ""
+    },
+    {
+      "id": "75099c0fd17b",
+      "topic": "enterprise",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGJIMlRlcFpCbThuckdRam5sQUlPWkx3Y0RWamt5RVNmN1l5cFFVTFhjdzA0LUlwckNYZlpoV1hhV2ZpOGpXZ2tYS0NoRF9BdF9CMVhmVXd1SDRfb09DR0szLVdpVTUyU0ZSemF0QmFwbHc0OUpHb1JpdnlDaFBTVnE0TTBUb2JZUEdoVWRBM2l3Vmt3NjFiZkRlOC0yY1FycEl1bjAtekwzeEk?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-25T14:24:00Z",
+      "summary": ""
+    },
+    {
+      "id": "d2a20d630d81",
+      "topic": "accounts",
+      "title": "Healthdirect quantifies the carbon savings of virtual care on AWS",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa01jRHpWckt0VzdES1cyZFRsOGRDRVllR1lPeWJaVGF0LTY5QkVBZXNTcWRMbm5Pc1ZEUlp6UXJOTXZKMW5WcGhwbktRZ1dGQ3VxTTBKcVgwSENEZHRNNFBjMTJ6Q05LWUZDN1IxZ2ZmXzJEejFGM1pWQmRRaHZlclJ4UGpEUEU?oc=5",
+      "source": "Amazon Web Services",
+      "published": "2026-12-25T13:01:17Z",
+      "summary": ""
+    },
+    {
+      "id": "9e08d63cdd94",
+      "topic": "enterprise",
+      "title": "6 Key Mistakes You Can Make When Trying to Build Rapport, According to Experts",
+      "link": "https://blog.hubspot.com/sales/rapport-mistakes",
+      "source": "HubSpot Sales Blog",
+      "published": "2026-12-25T12:52:41Z",
+      "summary": "Sales engagements are pretty strange interactions when you really think about them. They involve an element of friendliness, but the endgame isn‘t making friends. Shocking as this sounds, you’re actually trying to sell something when selling."
     },
     {
       "id": "9b776798cf6f",
@@ -182,12 +299,30 @@
       "summary": ""
     },
     {
+      "id": "2abfb6e24afa",
+      "topic": "enterprise",
+      "title": "Ankur Gulla Joins Databricks as Head of India Sales for Traditional Enterprises",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQlhMY2d2OFUxWGw1U1RrMmZuaGdTLUh4QjVTQlJ2UjNScWdDS01jRFFJMmtVMy1WRC1tR3pFakNadEI3TTEzd2tSenR3anRpX2h4NF9tdUlpM01mVmpSQVFNRFNTclNmWU1QSmE5c2VYX3hvWTZveVMyVGpZTTloNk9qX2hsU2FySktEQkhhckRKalN3ZTF0MkZ6ZkR6NlBo?oc=5",
+      "source": "https://hrtoday.in/",
+      "published": "2026-12-25T10:46:20Z",
+      "summary": ""
+    },
+    {
       "id": "e05c4b0f6431",
       "topic": "strategy",
       "title": "Cellecor Gadgets appoints Anil Gupta as CEO",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRnJJRVRFVHRYNl8yY1JRTkN5N0dPUGQ2b3hOdTBBS013Tl9DejRFYnMzRk5UNXV4UFIydU5vNjY0YUZ6UWJEUjhMY25DdS1jcmYwcU41S0xFa245R29FNjlxSVhQWkhDNGRjczBENm15RjhRUnNXNXpjLVpDSUFWeFBwQ0I3NG1maU00SFI3bmhmQXlhVGVENWhoVW1UankxeUtZNmhmVFZkWWs?oc=5",
       "source": "Exchange4Media",
       "published": "2026-12-25T10:24:41Z",
+      "summary": ""
+    },
+    {
+      "id": "27ea9834a0d8",
+      "topic": "strategy",
+      "title": "Gina Hinojosa Responds to Deadly Warehouse Collapse in South Texas",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMjRYSDI4REEzb29TbnVtTUxHRnZ3YjA1UEs0QUx6Vk9JcWNBblgxaDV4ZTJiZU5hOUhIOWtFOUQwZkxsR3E2LXY2dEs1ckk2UkF2Q2VmODdKRlRBQm1ZRU91cXV4ZERydUt1ZkxkV1ZxcVlLaXd5TFkyakpYX0hKV1pRaHlWMkJtZlJGSkVsUW1tdXZycmdFb18zUTVpVFd5WEFFR0ZySlltd1hTeDNWeU1NdnpWNzE1ZUN0M2JrSTJlWURsT2c4?oc=5",
+      "source": "SupplyChainBrain",
+      "published": "2026-12-25T10:20:49Z",
       "summary": ""
     },
     {
@@ -227,12 +362,12 @@
       "summary": ""
     },
     {
-      "id": "4b74ab3f5eaf",
-      "topic": "performance",
-      "title": "GAC Gains Global Recognition, Ranking Second Worldwide in Overseas After-Sales Service and First Worldwide in Owner Ratings Among Chinese Automotive Brands",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNQlNqZXBoVDBoeXBFaG1aaktXVnl1VHg1QzhoTV9jR25WZ205blJGc1pwZjFDX1Q5NURiSllNbE5EcU1fNl9KMml2NXAzdGVZWkN6bUtqX3FxRktEYUpqVkxUQWNsQnF6MERkdTlacEVTSjhvRTVaWktSemhKcUNRMzZCeS1uaWJzX1BqSHRDTWtuSXJwOUp2cC1pS2hwTWZzLU5GQWgxaldleGxTUEZyLUVDRHZXMnBlUndxNncxNmJ0WjloT1hCZHRNUFhqbWlRR1lnQjlLRXNyUmVwRG56NW5SdThaWmpBbDgweW00N1BwVUxZd2JMVW5aNDJZVTQwNGRuWGNiaVZUQzd6OW1uSEtDb0w1RnQ2RDJYekRPSk1TeGE5Uk1hU2dZSmJ6NHZKbFVNMzY1dkdjd0VxVGxzQXkycG9OUjdJQXfSAc8CQVVfeXFMUDJrX2FLR1drVUxqU3dnOEZ3RklRc0J1LU9yZHE4ZVFtdTYzZjVodXJDMEtrWHRKQlV4aFk3RU1Jay1NTTJ0RURma3BTcnNLWVhWYkNQRUJSSmMxeUZ3R0x6ZGNWajVxN25MVFVDS2V1UVY5Y0pLWW1QeTh1QkwzSm5Wc0lQazExX1hnTk5vZFJaTG4xZnJHcnhWQW5aOGYzby1MVlBjUFkyTE1nWHNWNTh3cjhhend6ajhMQktKWG5PbS1KenhuMS1zYXdyZWRsX0ZpNGRKWU15N1A1TksycWNaVzBtdWdidlpfZWJtZnVITU5FZjg1TzRVMTFVbFBzMkpyVWJ3ZHNPdjRwWFMyZHVqQlZDTThlMXJZZUN3S0ZjUEJScmpKUk5vR2Z2ZUxrV0pKRWE2MmJENGEyWDdtM1RsNkhiN0hnZFpBZzFUOU0?oc=5",
-      "source": "The Manila Times",
-      "published": "2026-12-25T07:55:00Z",
+      "id": "803c8ef56fbf",
+      "topic": "branding",
+      "title": "Geetanjali Thakur Joins PepsiCo as Associate Director, Integrated Marketing",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3dGWll0TjJjVkNpcldEeXRjampPcmxXTDNrUEdmTEh5dElwZDdnUDJRdWRHYm1jWFRwWk0yVFF1bGNiMVQyUTZUMENDRTNrcGp4akdDNi11Ym15TEpxemNiV1dOYUhuNVpLcHlTbHcwVkJCTTdkV01aeHQwNEQyWmFKeTB1bFVvUGp6ekpOYVdwSDdjZEtLS2ln?oc=5",
+      "source": "https://hrtoday.in/",
+      "published": "2026-12-25T07:50:21Z",
       "summary": ""
     },
     {
@@ -245,12 +380,21 @@
       "summary": ""
     },
     {
-      "id": "2f89676b8f5e",
-      "topic": "accounts",
-      "title": "Chad Olds Takes on VP, Software & Services Role at NVIDIA",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRSl8yN3gzMnZ3ZTVtQzZjUF9jcVZ3QWtpRTNvbWd1MlcyTFJmVFJYRC1xYlBtbTNZSlVWaG9lMU50Q092aTJYbU1KR2d3QWVjX1V5djNKOEU1V0dBZVU4MmNZWmpfSERRTm1qZWhlQk13NVBmQ2dDZzFhdHNNV0k?oc=5",
-      "source": "https://hrtoday.in/",
-      "published": "2026-12-25T07:20:23Z",
+      "id": "a522f2f784fb",
+      "topic": "performance",
+      "title": "GAC Gains Global Recognition, Ranking Second Worldwide in Overseas After-Sales Service and First Worldwide in Owner Ratings Among Chinese Automotive Brands",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPUEZ0TjRpNDUtWVlNbXcwVXhKMGhoVXhZTDhqbGR4UGNqUHpEMkNiMDdVOG1sYkNEdjVBeVpqaTYyTFg1akE2c0dGblFvXzNBUmYtYjRFVlFEcWl6bkpVVmZJUVAxekVYSTBIQUtLY3B2QTNUZTZBN3o4MFVBenhPYjhpV0VRZW4wYXp6OE1EODBjbDN5MGJvV3piRWV1NW9DNndTTVBDMEo4Z3ZPOUtxNEVqVktoRUJHNVVhTXJCU3lkeUZzWjVFSU5IMTlaV1pBdHFNYnV1M0ZFUURlMHdVeUlQemRyN0FYM2hVR1RYVXAwNGV3dWJCLVVQdTZIUENpMFRJaWRjQVE3ekFOaHhwZWVOM0FQR0Vaak9lUVpuSkJkYXpSYjJN?oc=5",
+      "source": "Big News Network.com",
+      "published": "2026-12-25T07:35:00Z",
+      "summary": ""
+    },
+    {
+      "id": "224fa139ff19",
+      "topic": "branding",
+      "title": "Shagun Seda joins Apple India as Head of Marketing communications",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmMmZiU0lXRFJwYl81ZnhxRTRSaXN6Q2NGandrcGZ1YV9lWTZvRUhBY1lwWjhUcGppVEttZ3NISXF3MkNtbFoySkdLZTNiSnNyS2hwbGxrRUo5S19MbW5tQVRZMzgzT1Jzd3d2Ymk5OXJMdkZlZjF3TGp3?oc=5",
+      "source": "Indian Broadcasting World",
+      "published": "2026-12-25T06:43:47Z",
       "summary": ""
     },
     {
@@ -269,6 +413,24 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVluemdhdnpWRHRMTlNPUG5DRmoxWFViUEkzN3cxd3pxeUdnbVhjaW9EX3lVY2ktRXFTQUpfX2U3R0pQVmk5YWJXT3gzNnh2LW5fdGNkTmQza1czdjJxSERURjZ2NkdfTkdlZEtWNi04RkNzNWY2dFN4VDlWbzlOSEdPbHk?oc=5",
       "source": "https://hrtoday.in/",
       "published": "2026-12-25T06:30:29Z",
+      "summary": ""
+    },
+    {
+      "id": "59053bcea968",
+      "topic": "accounts",
+      "title": "Bites raises $40 million Series A for AI-powered frontline training",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0tRmxRZUdTUnkxNUgwZnlHdzMxUXpsaFJTeXpraU9ZZy10NWx3bmJiUHpoTk1yTTJfQXJ1LWphbzRDNk9K?oc=5",
+      "source": "Digg",
+      "published": "2026-12-25T04:28:32Z",
+      "summary": ""
+    },
+    {
+      "id": "249fd5b870d9",
+      "topic": "accounts",
+      "title": "Novotel Hyderabad Appoints New Associate Director of Sales",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94c0NfSWpsTVAxS05IdTVSbmVJMGdpVnpQLVNDcUZ4ZWVrNDR5R1lfMk5hb0tXeEpDZ3d5M1BiS2dWUUtLUG9malNfbjBLUlpMQzlZQXpZc25lbDloY25GZGFqazhfVF9MWUtFakdoM0I?oc=5",
+      "source": "https://safariindia.com/",
+      "published": "2026-12-25T02:30:59Z",
       "summary": ""
     },
     {
@@ -326,12 +488,30 @@
       "summary": ""
     },
     {
+      "id": "5d5dd0ff3e40",
+      "topic": "performance",
+      "title": "Set For Life Announces Christmas Eve Winning Numbers",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PRjIwZHVSX2Nva2lhVkZiS3gzT3hjTS1raTdYX1BHUUlQOW5EYUNvUmU5TlFINjEzN1B1YnlTZ09qOVpMWm1GbFZmREdQdUs2dGFnaV90c1REdW04clFGWVBLaVdPeUtYZkxJUUl3?oc=5",
+      "source": "cwibc.co.id",
+      "published": "2026-12-24T21:03:00Z",
+      "summary": ""
+    },
+    {
       "id": "5c15e24e5f9b",
       "topic": "performance",
       "title": "Activision Defends Modern Warfare 4 Sales Performance",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BT3UxSTNTcXllaG04N3ZRS19mVlVVVE1yRHF0dE1fRWU3alpsenhlc01TNTV0LW5XVTVEVHNZN1BFUGFCQU5yblE2TkVPU0VWNXVjd3dYMGxWQU5hUGkwM19idy1XMjNiMjNuQWlKOA?oc=5",
       "source": "cwibc.co.id",
       "published": "2026-12-24T20:56:00Z",
+      "summary": ""
+    },
+    {
+      "id": "ed6f4797d4c7",
+      "topic": "strategy",
+      "title": "Iran Claims More Tankers Ablaze in Strait of Hormuz",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdXBWd2FMclhiSGZBQWxRMTA2QUFvM1AwWktjT01ZTml2c3pCX2hzazZGSVRNVjd6c3JBaTJCZFVwVUQ5Rnh6a1pPWkdaRGxvQzBNeFJneTNOOFp0LUlzektjVGlMa3dTRzBCLW1xYV9KaW42R2FSRnhxSURJMnA2MUh0NVAyMURiWmF4U0JSaUdTNm5wMklpN0FrVXhKa1ZTVk5UbkZ4N1JBTktBRXRNZndJbzRfN290bjlFMk1NaGdHUDRkTUlELXhhYmw?oc=5",
+      "source": "SupplyChainBrain",
+      "published": "2026-12-24T18:50:31Z",
       "summary": ""
     },
     {
@@ -350,6 +530,15 @@
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IdUJ1VlRxMmh2Z1BCUVJXNGFPa2Fub3JxSFRZdHF2S01PeGRCeEJaTjRqUEZsaDZYTzF2OHkzT284SjBCZUpPc0VRbnU1WDVoQllvMmtpbHpkYXM1ZTZJRmZYQm1JWHdTck1tbm9sLXBpUDV0dlVjR0RmQjRXQQ?oc=5",
       "source": "MediaBrief",
       "published": "2026-12-24T15:48:28Z",
+      "summary": ""
+    },
+    {
+      "id": "215d832abdc3",
+      "topic": "strategy",
+      "title": "Aman Tyagi Promoted to Assistant Vice President at HG Holdings",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTDVMU3NfYzRUbFdJRk41dFp3NjRscEZnZy1kcXZid0kyVVlIVDRLWU1rczNaaFE3a05McW80UWRlSndVX2pDd2NvR28yaERSdTJ5dGZLbHBjeXY2TDlXQjJSRlc0b0RIVkV3MEwxaml6eWZrSWZrWFZVSXFhZVZ2Mm9FaE8xU21qT3c?oc=5",
+      "source": "https://hrtoday.in/",
+      "published": "2026-12-24T15:22:27Z",
       "summary": ""
     },
     {
@@ -416,6 +605,15 @@
       "summary": ""
     },
     {
+      "id": "e20ca81c2906",
+      "topic": "enterprise",
+      "title": "Letter to the editor: Don’t trust fake tech saviors",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeUhCT3FwbzBYTjJfN3JIYWlVY2dVenluM1BHbXB5SEFWOEV1RVcyMldqS1kxcDg1c013NFlWeDZiRnFfTEV4SlNjMkxydnhrUHBscHFDOC11VXh3ejVscFN3OEJWM0ljRFdOTE9qZG5kVFFJcl9CWm1sbFVlMk5VZUdNZEwzeG95WHJ5QmFveHMxWG84UHVwenhzZGRiOUFMNzBNMnUxSDUxQUlBMFJuNjhhQ1MxSjNvNUd5cDRtYw?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-24T11:00:00Z",
+      "summary": ""
+    },
+    {
       "id": "3a2c7cac7131",
       "topic": "enterprise",
       "title": "Police: Woman stabbed her father to death in Millvale",
@@ -443,12 +641,30 @@
       "summary": ""
     },
     {
+      "id": "1992c273d7e4",
+      "topic": "strategy",
+      "title": "U.S. Judge Blocks New York City Delivery Driver Protection Law in Win for Amazon, Uber",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWExodU8ybEtLVUwweWdjSk1qZDI3T0xQb2VyZ2JXSDh1eVhVYWdaZlY1dy00NUdsdkFaSzdjdDN5S3JhQjVQOTVDQmZVWGhXVXE3OW1Lb3dYdXkwRkRQcm1iZnlPZ19TNnBuTEpONll3OEh0N0h0TjAwS2lqc25Wd0NiNUp2UHhBQXVZLWdtREtQZkpHb1QtSl9Td3l5M1JlRGRORU1uU2tQc3RoclNOTDdXOVk4d2tjU003NWpkZl9paHB4S0lTZU9QcWxBd1k0OFVvemdMRlplMVNlQ0NxR0Y4ZUROelhNTVFJQTc5UjZ2R0ZvWm1YUg?oc=5",
+      "source": "SupplyChainBrain",
+      "published": "2026-12-24T10:23:48Z",
+      "summary": ""
+    },
+    {
       "id": "6c47641f3dc0",
       "topic": "accounts",
       "title": "Novotel Hyderabad Convention Centre & HICC appoints Taniya Sahu as Associate Director of Sales",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzd2ODRkSlNwbEw5S1F1aHFKM3hmZTBHUWpiNUdBUXBiOWUtc0tMU0hkVkptQkx4WENfclZHXzRSZ1hiU3Y3MW5YS3RXQ0lMZW1TSFpwMTg0VEJKUmVTd1Fac0YwZEtHd2NjT0lUTXdPRnB3alNueWVvOVphOFJPQmJ2azNxUThET3dseTBJWGw4TFFJOW9raEpMME9ZcDI5N3FLRGZNWVl5NnZmMjF4UW8wWVRfaGxl?oc=5",
       "source": "Odisha Diary",
       "published": "2026-12-24T10:04:40Z",
+      "summary": ""
+    },
+    {
+      "id": "3482a5117f5d",
+      "topic": "strategy",
+      "title": "US BTV+ Schedule Shows - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01TW9sMGY5THNEcVhJWmt4VHBLVjBRN0xGM1RXQkFUMGxpbGNESDExNDc1RkI4VE9ud1lhT1BPM3lmbFg3ZVM2dE8yMW9nQlZ4WHlXakx3d0phYnZtTzlTM1pjQ0NjMTVsQjJyNXREZw?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-24T10:03:02Z",
       "summary": ""
     },
     {
@@ -506,12 +722,30 @@
       "summary": ""
     },
     {
+      "id": "27f4f42f505d",
+      "topic": "strategy",
+      "title": "Costco Business Model (2026): How Membership Fees Power a $303.2B Retailer",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mTVVOdGdEYktBWUlNOGlKS2tZOGMwMWZsNGZncnphUWlsRTB5ZXZrRUxsVVE5NVlHc3NqSmh0XzZLRXlZYnFaNnBldElBMUs3VkV5aENzdzF1Zw?oc=5",
+      "source": "FourWeekMBA",
+      "published": "2026-12-24T08:00:00Z",
+      "summary": ""
+    },
+    {
       "id": "8320192ecdc4",
       "topic": "strategy",
       "title": "Kiwi legal tech Dispute Buddy banks $680,000 Seed raise as it hits $1 million in sales",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOXFlMDZDYzM5YTBSMVBVMjh2YXRIYTFrSnNLcmRGbloyLW5lQ19JYmZKaWFuMkt0VnhlTGlYUEZmVXZwMUQ5NXQ4d3A5UUU5OTRUQkdtVDNRZ041LThab1RoYVFGb2s0WjJZeElaUW5pU001dURZd0FNblFWUW9BRmxfeGkwVHZoMlVJWkE0UTdpdWZ5Rkw4QUJ6emVSMlB2NkVrUXBXSnRNSGlnRVBqTjJMZDZqX3F6NXh1WFg2cDBnam4ta2c?oc=5",
       "source": "Startup Daily",
       "published": "2026-12-24T07:51:00Z",
+      "summary": ""
+    },
+    {
+      "id": "3a5bef8022d8",
+      "topic": "strategy",
+      "title": "Turning Peak-Season Lessons into a Year-Round Operating Strategy",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON2FLcU9WaE00b3JscUJVZ1BEN2FyMWE4VWEwdUNZQmRHeWdDb2Y5TVR2OHhUb1oxakdNbk5MUmxGVVRCajB5cU54OEg4U0dPRWxhSFoxSDNNeDdqT2tGakU1Z2Z4aHI2NVBBMzR0UUhRQ09xdmtLZ1BFSV9IUUNrNFphQnFJQ1FWQ2s4NEp4YWZuUDJqM2JtempFcUtUN3NFYTlNSHgwM0hZOFotSTh6am9qM1AtM191dWdnUTJ4dXJ6Z2lE?oc=5",
+      "source": "SupplyChainBrain",
+      "published": "2026-12-24T07:38:57Z",
       "summary": ""
     },
     {
@@ -560,6 +794,15 @@
       "summary": ""
     },
     {
+      "id": "396a927b9b4c",
+      "topic": "strategy",
+      "title": "BP’s First Post-2030 Upstream Look: What’s Making the Cut?",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aRlNHRE56anlqcmtzb0JNMDRnNEJSTUU4eFhiOTJFMkFhbHVpdzk3XzFTNldIeFI3Uk5obVIxeHRTRVQ1TFNRMjBFa3p4eUZ1MWVIWGNtdERFcG04MXhDd1lNclhObDlCSTRCUUpBSlpHQQ?oc=5",
+      "source": "Energy Intelligence",
+      "published": "2026-12-24T01:21:09Z",
+      "summary": ""
+    },
+    {
       "id": "fbdfb6d3497a",
       "topic": "performance",
       "title": "Lumentera adopts Tableau to analyze data and develop AI sales tool",
@@ -578,12 +821,21 @@
       "summary": ""
     },
     {
-      "id": "fab69c19ea11",
+      "id": "9b55a38e6379",
+      "topic": "accounts",
+      "title": "Cellecor Gadgets appoints Anil Gupta as CEO to lead business expansion and growth",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxORHRpS0tRSWs1SEJxVERQZWFTeUlCaXhpa1RxWnNXeWRtcUt2T3k5Z29mZ2JRdGtqaGNmOXYwcGljLW1DMnlyX0FiMFJtdlROQjgwanEzRnRrR25iSHEyN2hiRkF5djZ0UXZXbmN3UDFTNDBYSjFFSGpuWnZsVTU5YnQxQXdaVVo4Yy00eFI3UUIxRnlmSnRNbGpxTUN1dVd1THVOSGZ5MEpKSUVpT0loRWREcEJ1b1dzX3k3UF9pb0YxUVhyMkk1dlpTNHpKZWdCVnlOZ081amxrcEdFelhtVnNtU2l0ajdKYTJvWm9PMTZTbXN6RVNUTGF5ZVZIbjlDZlhiWE43MGVWOVc5OHZCR0dWWdIBmAJBVV95cUxOdTJpd3NxM1ZXa285NHVBX3Q2NmgzNDBOZ3hlQzk4cEJBaktNZS1TdTVyWDh1dkRsemw2bmZTRlNyclFBMTAta1o1VEVzV1JOWWZZUTAxdFFsVk1qTWFRZFhCSTRiNVV5ekd3bDZtOC02bmRhMl92MlVUNWZoSjdHdzJkdDU1YTkzVDMxQXd6WGZUUjJRVnlUV0p1UVIwQzdTcjVNUmtxSWowZ2NCMlQ4WTAzVE1hcGJKcW51aWVSMmRzODFtWnNOUHVtellBTW4zME5SRUFHbmlvZ1NpRkhBTzNWakFvUXNUNUlSUWtTeFozeWoyWDJTWHlCMlc1dDNvQXhWZkRhaDhBQkRYYm1FbHljUWNtSzR0?oc=5",
+      "source": "ET Retail",
+      "published": "2026-12-23T21:41:00Z",
+      "summary": ""
+    },
+    {
+      "id": "3914d3c7d971",
       "topic": "accounts",
       "title": "MET Florida Announces Anthony Genovese as Chief Commercial Officer and Appoints Him to Board of Directors",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYklENnI4UzJST28zNUZUd1Awd2duSUhqZEJWT3Y1VkhCZ0kyM2M1c05JRlZGa2stZ1l3U0lBMkYzbTJqcGk0eEY4OWQwYlA1UEpDQy1JM3NkV1kxNnJIbmd5bkpzcjExTkM0RG5Qc1FJTFRYNTV0d0VnQjlWendiME41YnZkQ1VWRVVZd2xPUjNqUUE0b0Zodzl3RDE1Y1lNenozdGJuZVNwcFJrcUJBYTYwN25xeGZRNjdLRWFpLW9fQjJ1ckloQlNVWDZpQ2pMdncwMXRNdmZscGFwWUdjY0hqejNwVlNvd0dPaXNoX0lURnlLaUViYXMwOA?oc=5",
-      "source": "The Des Moines Register",
-      "published": "2026-12-23T21:16:03Z",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVlpUTTVhV3ZsZmNDbHFOeF8zNjlaMzF6cFlPY2NNMzRWdEw0VTAwa2oteHBtZFU0bE14Z3hZSjM1WUl6X3ZmdDVDV29XOFZ4TmNHQ0JEZ2tEaE1lVG9qUHd0WV9fQmVUakRFS3BDc19MUzRlT3pCdHgxNWpmVy1uX1h3dDBkaWNWY1NKYUZmRy1hNUh2ODNUZXczZ1Z1TUhTcEgxTlFHVlNuUExJVjdkV0RHbjN6VENtQ1l4TUI1eHJoVXZfQ3Nnd2RZaEJJZm5yUXVrOERLM2FoQzczRHREdi1SRzY4TElnSDRNUUlBeGV1TGIwbEVoRTFCMGE?oc=5",
+      "source": "MetroWest Daily News",
+      "published": "2026-12-23T21:07:06Z",
       "summary": ""
     },
     {
@@ -596,12 +848,30 @@
       "summary": ""
     },
     {
+      "id": "66433ce89577",
+      "topic": "enterprise",
+      "title": "The Steelers lose Keeanu Benton for the rest of the regular season, but Mason McCormick is nearing a return",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWktOGNVSHZjbk5QM1lHUFFqdjBIamJ6dVVGMFBNTFp5YUJySWNJQlN6Ql9PZi1hYVl0bDRGS3RXOUxnRlp6WXRqMG1aN3hGVjNKdlhFVlpPYk9QdU9BWTZQVEJVZ0M2eUg3S3d3a0FMX0FtanpBaFlMV2FJRTd1TmlFdnRTNC01T0NyN3NoSVU2Y1l0eElOY0xIMEEzZW9rTDBWbHpBUERzaDN3UU1vbUNjRUR2Rmc?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-23T20:21:00Z",
+      "summary": ""
+    },
+    {
       "id": "adeced1b0050",
       "topic": "performance",
       "title": "RH (RH) Opens Aspen Gallery Spanning More Than 25,000 Square Feet",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTmc2UUhoWmkzN1M1WnNrQ1RVMDI0bHRTNURHa0FRbUlGaDFnbW9oUFd3M1FpUnNCLUJ0WEJkYjkyd3duODdRYkZBeFQ3Y0cyVXhXdENWdndkZWMzenhCaGhaaFVPMzdZUXpqVGtLbGVDZWRReDZ4SWYyTDFCQUZFRjE5R0lISkg4Wmd6bEFxQVVnZnZfN0w4cTJIZnAtRjJjU3FXYUJLUVY5QmhPSjJEOFowSDFtOWtPR2V2Z3ROSXRqZ2M?oc=5",
       "source": "TradingView",
       "published": "2026-12-23T19:15:00Z",
+      "summary": ""
+    },
+    {
+      "id": "413f9e322712",
+      "topic": "enterprise",
+      "title": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWFNBdXloQXFuaFRmd0xZbkJHQ044NU5XeW1WVk9IQjlELU1qbnRVZ2c3c3N0VXZDWEJTbGR0S3NJYmh0UFBCVTJ1bE9pSmlqVHBqT2ItcTJmR2NfbXJlenhfZUhYUWpGUU03bWFzeEw5UEs5R3pmT0JSTjdfTVVvRk0zMm5HTm5EQmYxOFJoZFNnRUFxUEZZbEpuUC1YMFlh?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-23T19:14:00Z",
       "summary": ""
     },
     {
@@ -623,21 +893,21 @@
       "summary": ""
     },
     {
+      "id": "bc4aa206b096",
+      "topic": "enterprise",
+      "title": "Jack Bicknell, who helped put Boston College football in national spotlight in 1980s, dies at 88",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEVNX3hYWTFwaWU1aVhXWkJ1MXRfMzhlYXQtVFpZTlpLZEI0dG5KekJ4M3djSUlyU1RnSHRBSGI5M0V5b1FYT01OOENIOXlDMHdVRXpyNXVOLVU0YTZ5dnBldXNYNE55UjBFSnprcGtCbG1MZVRxVFgzdnNCUmxHV2xmSWh4QUNMdUVUZlBEeWVxXzdURXcwU0tqNkp5YWtaWXQyalVHMENOdmlNelVJ?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-23T18:37:00Z",
+      "summary": ""
+    },
+    {
       "id": "27b7ff18b1d9",
       "topic": "branding",
       "title": "NDTV brings Shubhranshu Singh on board to strengthen brand strategy",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVJJR2NDdmhVMnd2MXdUZ3ZSQmlxQWF1UEZpMUJNZjgwTVF4OGxfb19nUndnZVctOTJKM2FRSjJBeXZvX055Q2lhN0c0cjlDZUtzMjhaYUFrNlUyMnpBR1pXcVY0Ykt6cEJtZDlYVEpTRXc4NGp2cDV6VnNnbzl5ZTd2alo3MnJHdEVwdVdhMDc3eDlBUHF1V29HZEpwOGR0OU5Z?oc=5",
       "source": "Indian Television Dot Com",
       "published": "2026-12-23T17:09:17Z",
-      "summary": ""
-    },
-    {
-      "id": "27f4f42f505d",
-      "topic": "strategy",
-      "title": "Costco Business Model (2026): How Membership Fees Power a $303.2B Retailer",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mTVVOdGdEYktBWUlNOGlKS2tZOGMwMWZsNGZncnphUWlsRTB5ZXZrRUxsVVE5NVlHc3NqSmh0XzZLRXlZYnFaNnBldElBMUs3VkV5aENzdzF1Zw?oc=5",
-      "source": "FourWeekMBA",
-      "published": "2026-12-23T16:23:50Z",
       "summary": ""
     },
     {
@@ -740,6 +1010,15 @@
       "summary": ""
     },
     {
+      "id": "893a8f19f9ba",
+      "topic": "branding",
+      "title": "The Angry Birds Movie 3 lands in cinemas this week",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZCTjI0THFFRWlVN0kzenc1UlE1c3VIWmRnbWE0YXV2c0ZTTzR3TmtSUHo1SjVhR05YT2htRzMzQVVDdEdYcXRnOWdyTHZHMFVXOUtPbGxWY1l1cjBkdDNOd0VVbGNNS0NZdzF2dW5CUXdEc0ZWOTduVU0tck1QTUVxS1RhQQ?oc=5",
+      "source": "Pocket Gamer.biz",
+      "published": "2026-12-23T12:34:00Z",
+      "summary": ""
+    },
+    {
       "id": "7ce6586fed25",
       "topic": "branding",
       "title": "Equence appoints Antara Gujral as Marketing Manager",
@@ -782,6 +1061,15 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTjRRcGRRcU1EOWQ3eUFNem96cklFam9Fa1NpU0VKVkNCeGMwMFo1bjdZQm1fNWdfUm9LamNOYmg2bGxpRVVVMjlKRXg4MXdzT3Y0SEhZVk1xZDZqdjNjamczNkNMaGR2UFRDQmVlRmxEYmc5UUdWRE5nRDNOeGI1OGEyeDhtMS00Y0NUTEstT2U0UGs2YXo1TXV3SmMzN1AwTU54dTkyUFY4XzVESFBKZlRYZWQ0Y2xOV2RxSk44cXZXMnJSWWZITTFMbFRJX0k?oc=5",
       "source": "Hindustan Metro",
       "published": "2026-12-23T11:16:40Z",
+      "summary": ""
+    },
+    {
+      "id": "77de992e6b3c",
+      "topic": "enterprise",
+      "title": "Letter to the editor: Ban unsafe artificial food additives",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMWcxWmNLMC1JRklRWGxFd3J2OUJMamxxWl9wdnlLYnp1QmFXajlWRlBFd2duWTVXQUFIcXg0ejEzUnp3bzR5Q2FrRkdvTmY2bm9DRkI3VkFDdjBuVXIxLU9iVThoWnk3b3NtUm0xVm5BZlN0czFrZ3E5ZncxM2FKSW9ac0FyR2ZuUE9OQW1PVHlrT0lUM0U0Uk5ZeVVlU1JIa09UcVFZazFoTGJtSXhMSnk1MUkwd2Q2XzNxa0IwcGQ4NGcwWDIxdWV3?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-23T11:00:00Z",
       "summary": ""
     },
     {
@@ -830,12 +1118,12 @@
       "summary": ""
     },
     {
-      "id": "61778e74a3d7",
-      "topic": "accounts",
-      "title": "Cellecor Gadgets appoints Anil Gupta as CEO to lead business expansion and growth",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOdTJpd3NxM1ZXa285NHVBX3Q2NmgzNDBOZ3hlQzk4cEJBaktNZS1TdTVyWDh1dkRsemw2bmZTRlNyclFBMTAta1o1VEVzV1JOWWZZUTAxdFFsVk1qTWFRZFhCSTRiNVV5ekd3bDZtOC02bmRhMl92MlVUNWZoSjdHdzJkdDU1YTkzVDMxQXd6WGZUUjJRVnlUV0p1UVIwQzdTcjVNUmtxSWowZ2NCMlQ4WTAzVE1hcGJKcW51aWVSMmRzODFtWnNOUHVtellBTW4zME5SRUFHbmlvZ1NpRkhBTzNWakFvUXNUNUlSUWtTeFozeWoyWDJTWHlCMlc1dDNvQXhWZkRhaDhBQkRYYm1FbHljUWNtSzR00gGYAkFVX3lxTE51Mml3c3EzVldrbzk0dUFfdDY2aDM0ME5neGVDOThwQkFqS01lLVN1NXJYOHV2RGx6bDZuZlNGU3JyUUExMC1rWjVURXNXUk5ZZllRMDF0UWxWTWpNYVFkWEJJNGI1VXl6R3dsNm04LTZuZGEyX3YyVVQ1ZmhKN0d3MmR0NTVhOTNUMzFBd3pYZlRSMlFWeVRXSnVRUjBDN1NyNU1Sa3FJajBnY0IyVDhZMDNUTWFwYkpxbnVpZVIyZHM4MW1ac05QdW16WUFNbjMwTlJFQUduaW9nU2lGSEFPM1ZqQW9Rc1Q1SVJRa1N4WjN5ajJYMlNYeUIyVzV0M29BeFZmRGFoOEFCRFhibUVseWNRY21LNHQ?oc=5",
-      "source": "ET Retail",
-      "published": "2026-12-23T08:11:15Z",
+      "id": "82c66704c09e",
+      "topic": "performance",
+      "title": "UAE Business: Bain urges PE firms to rethink AI",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CMkl4S0o1cURPRnVHUHp2N201eGUtNHI1djQ1TXptVHFaMS1NaDkwMnJoazBfZUt6b2toU3N2RTZMZXpQUzB1Mzh1a25rMDVUSkVB?oc=5",
+      "source": "Gulf Daily News (Bahrain)",
+      "published": "2026-12-23T08:04:31Z",
       "summary": ""
     },
     {
@@ -848,6 +1136,24 @@
       "summary": ""
     },
     {
+      "id": "f7227e830203",
+      "topic": "strategy",
+      "title": "Velasca Shoes: DTC Business Strategy",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HdVlmNlNYS0hJM1Q0Qkx6LUc2ZnJDbGJRbmRZUFNLdW1zR2tfZzhVTFBZc1pHSzlPWXhLcmFPTUg5cTlkYzlic25scGhyT1J4ckdRaWVn?oc=5",
+      "source": "Shopify",
+      "published": "2026-12-23T08:00:00Z",
+      "summary": ""
+    },
+    {
+      "id": "ec17fd8fe0df",
+      "topic": "branding",
+      "title": "Beekman 1802: Brand Strategy Behind Its $92M Growth (2026)",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oSXJiaFhBWldQZUpKR19iVEYyRnZrUzE4SXd5dHVxaDBvV1lmWkdXTFR6amVnS1Bsa3pvdVJmUmY4Yi1DRzZHcUVOYVJwZXhmbWM5NXhjUnA0NGtSWnNMdUpFTHkxZ2M?oc=5",
+      "source": "Shopify",
+      "published": "2026-12-23T08:00:00Z",
+      "summary": ""
+    },
+    {
       "id": "78f87b2fea6b",
       "topic": "branding",
       "title": "moreless - Design for Everyday Objects",
@@ -857,20 +1163,20 @@
       "summary": ""
     },
     {
-      "id": "05c1bde73581",
-      "topic": "accounts",
-      "title": "Petrichor: KI-Startup aus Belgrad holt Rekord-Pre-Seed über 2,6 Mio. Euro",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oc01oYlJKMlF4WlFfaEJ1aktHSGZva2hGbGx3NXZObVF6c2FjV05VWmtaQ2cwR0VTY1RyUThxaUw2UzZBRmxremJpSzVlWThvTk1aMGRnc0p0eGNHdWZHUF94MGwwR05YUzc2WnNZUQ?oc=5",
-      "source": "Trending Topics",
-      "published": "2026-12-23T06:45:00Z",
-      "summary": ""
-    },
-    {
       "id": "ed4b3ca008a0",
       "topic": "accounts",
       "title": "Belgrade AI Start-Up Petrichor Raises €2.6 Million in Record Pre-Seed Round",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00QTRJdUplNGx1T1ZvYVY1R2tiSUlkdEtaNjNNbzA4WmdncUVOcmFuekNRRDB0MnhNbzgzaFYwNVV0Yi1XcUh6a3VqMTJyLUwwaWFkdVRDdFZkUC1URDVDV0cxMDloQXpWZmJHOWptblh4bXlmRHc?oc=5",
       "source": "www.trendingtopics.eu",
+      "published": "2026-12-23T06:45:00Z",
+      "summary": ""
+    },
+    {
+      "id": "05c1bde73581",
+      "topic": "accounts",
+      "title": "Petrichor: KI-Startup aus Belgrad holt Rekord-Pre-Seed über 2,6 Mio. Euro",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oc01oYlJKMlF4WlFfaEJ1aktHSGZva2hGbGx3NXZObVF6c2FjV05VWmtaQ2cwR0VTY1RyUThxaUw2UzZBRmxremJpSzVlWThvTk1aMGRnc0p0eGNHdWZHUF94MGwwR05YUzc2WnNZUQ?oc=5",
+      "source": "Trending Topics",
       "published": "2026-12-23T06:45:00Z",
       "summary": ""
     },
@@ -947,6 +1253,15 @@
       "summary": ""
     },
     {
+      "id": "878a40a8bd8e",
+      "topic": "enterprise",
+      "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY0lvOHVSYlQ0NUF0N0JVa3VQVXFGdWNlbUFOZUlXcUZfRGl3MzM0MWNDV2JpTFlSVUtwUlAtSFdLczNqc1JzWEJTRGIzY1libE5GMW1jRktZUl9oUi1xbU1LTTV3YXVXVGlnbks3ejJnVmtQcUlDeXh6eldBRlRmcVZrWm5wNzI1MkYxRFA2NE1GUVFjbWE4dHo4V1JNU20tZTZXWVF5UnB2VjJvRGc4?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-23T00:00:00Z",
+      "summary": ""
+    },
+    {
       "id": "deae2cd589b7",
       "topic": "performance",
       "title": "Kia PV5 Proves its Success in Both Sales and Awards as Cargo and Passenger Variants Earn Global Recognition",
@@ -980,6 +1295,24 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOWVuWnZtQ2N5dHdTR2VxM2lab1Zwa05tVXJPbmpGcThWRS1BZ3lINnVRS2tTZW9ueWlkMElMNFhNUTVZVjAxR0M2dUNFSV91YTY2dW9nc3k0cVJzb3A4bzljaW1HR01aZWNMay1TZUJXRHFMcEEtekdTb3gyTWdvb0FveHZ4MC1weDdIeA?oc=5",
       "source": "Seeking Alpha",
       "published": "2026-12-22T21:55:52Z",
+      "summary": ""
+    },
+    {
+      "id": "56d88f98f72c",
+      "topic": "enterprise",
+      "title": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTIteUxnZnRLQUd1dWk2SEtBVXBHbjJ5dENsT09QODJoZHYyNFNEa2pJNzhld3QzQ1M4bUtzb3hGeEVLVGMzTVBlV3AyOGZadnFsbmNiLURVR0xqeUtDWi1hdlhhR19ld2lCOXNHLUdINGNjT2I3bDlSbHc5MmtFR3E5R1lUeW0zeE5RcmxYMWVtSjNHM1lNZXpOamhWcklMaUx1Q2U5TTM4Vm1yYm5MZFRxeng?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-22T21:13:00Z",
+      "summary": ""
+    },
+    {
+      "id": "e4715ad3edbd",
+      "topic": "performance",
+      "title": "Amazon’s Instinct Deal Exposes The Line Between Shopping And Buying",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckRZN0x6V2pHWTQ2LUNjcGJ1TWRibFVVckRqNG5ndkV1N1RMOEdobDk5Y2hhYy1xQmZuQml6QVJncGZsQnpyT0wyTmNqYjBVOVN3eHdGQzhGMXF0RXFBWG1ZM21SbjJWYTBVc1hubHVHNGlrUElVRzJPaVdtUnJxVmxGdzhjX1pQd1ktRDgzRG1xWWhFLTVQWUNESnZZU3k1?oc=5",
+      "source": "Forrester",
+      "published": "2026-12-22T21:01:02Z",
       "summary": ""
     },
     {
@@ -1019,6 +1352,15 @@
       "summary": ""
     },
     {
+      "id": "235211cedd9a",
+      "topic": "performance",
+      "title": "Can Dollar General's Store Remodels Sustain Their Superior Returns?",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX1Rnb3NKLUpnelhkeFVaOThqMC1Da1NJYTF2LUFDR29fN1pqaDdpQlVzS2JrSEluQXBnLUtHNDRlX2lYbU5MQ1VpT0JRb0JwRUM2elhEcWdsek1JWkRFQzdmUmM2VXhaaUJjWGRrbHBKUWNOSVJWQWtnWVJPcXZfeFRvMEhMVVVwZ2xFenlpcnZNWE15UXRsMVpfRW1BYTRsYU9RMVBOeXdnLU92d1ZCQWlvNW43UEs1SG1kamhiOHVRWW5CcWlZb29uRXhNSkVsY2k0WlF0TlBhaHpCejdRMTc2aw?oc=5",
+      "source": "The Globe and Mail",
+      "published": "2026-12-22T17:13:10Z",
+      "summary": ""
+    },
+    {
       "id": "592d07799328",
       "topic": "branding",
       "title": "2027 Personal Branding Trends –Part 2: Stand Out And Deliver Value",
@@ -1034,6 +1376,15 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1NvamRKUFZUQ2NwSnBtY3Z0SlVCWXplVG9senFPdFF1YmJDdDEwV0JvWWNFYUhaOXEtZlc2TEtQTENtbk5rOVhvWlpNaWlMY2VwRHFjd1NyYXpIeXh1TUVDbWl2TUc4WEl6czdEdThuRFRTelhITFVKRWYxTlF4NWt4ek02UUVIWEswZjZhU1dmd3NETFZFYVZzenE0WkdHTXJ6d2pqd1puN1huMVBZWg?oc=5",
       "source": "TradingView",
       "published": "2026-12-22T16:57:15Z",
+      "summary": ""
+    },
+    {
+      "id": "e710bae46ccf",
+      "topic": "performance",
+      "title": "Lotte Wellfood Expands Kancho Choco Hoban Production Amid Viral Demand",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT2xTWXRoTHlDQlpyeTI3d0Flb05aeGVPa09JdTFPckVTRzFRaTFvTDBoVFBJSWpCQ1NHVU9TVTFUTFpqMi1ZNnotT3ZZeC04eC1YXzlpU2Zza05sall4WS1sMEZ3STFURFVhc3pTc3lROUo3RnBrMUp6RVgyWW5qTV9PUE5uWHdl?oc=5",
+      "source": "조선일보",
+      "published": "2026-12-22T16:21:16Z",
       "summary": ""
     },
     {
@@ -1055,12 +1406,12 @@
       "summary": ""
     },
     {
-      "id": "2a10335c5422",
-      "topic": "performance",
-      "title": "Tamra Wade Team Accelerates Southeast Expansion, Launches New Homes Academy",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNREhVSVoxbkxXclR4a1lmcHVYQlRrQkpJajliUk1weGw5V3BVLUdXaGJVd0Z0RHpBbF9GQW5WTjFreGJITWRKQ0UyTzE0N2hVajRZWS0xZjdOX2VNREFadUkzZ1BYUHVXWU9FOGhtR1lrNm9kbU0zdnBUS3NLUzBXMXVnbDVWWW83aHA5bnZxbk5Wd1k0cUxoYUg0NmxCdFJnUVk5Z2NtRXFDRWJZdDRILVJOekEzNV9zNlZlVnREMmh5bUt1Vk1sd01B?oc=5",
-      "source": "The Detroit News",
-      "published": "2026-12-22T15:02:16Z",
+      "id": "1657c2a724e8",
+      "topic": "enterprise",
+      "title": "Tim Schooley joins the Post-Gazette as economic development reporter",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWtZU1E1dFRuZVJkZm5CamhNN2d0LXJpOE1TemY0VmZJejlrY3ZJVnEwZHBZRlFJdmVGN29ibnI4YUpSMHlmZXRDcTJGQ2pTNkxKQ0owUlVUNTFaV2E4UzRBVDgtVG5oSWNPVEc2RXpQanMwSnRhVW1JOFdzOTVrNkNYVHM4bkZQdDRYNDlhUTkzTFJQMjJPLWtGeVdzVU5nWjZHUXkyaVg4ZTV2SlFkNzRuU3RwZw?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-22T15:11:00Z",
       "summary": ""
     },
     {
@@ -1073,48 +1424,30 @@
       "summary": ""
     },
     {
-      "id": "3a21b76d4620",
+      "id": "1f3cf33cc690",
       "topic": "performance",
-      "title": "Peer To Peer Network (OTC:PTOP) Expands Recurring Revenue Model with Launch of AI-Powered MOBICARD(TM) Premium at $9.99 Per Month",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObWR5VWxWM1pxNVRkemdfSHpxVkpzbE1fdHBuTzVjQ3R1Nm5ITWw2NFhGV2FKS1N1dWpieEgwcG9GUzZwWFlTMEprMUl4RTFuSFBlZE9hME9jTThLSUtEbFNtbUxPeTk1RWpyVVVwYjE0cjAtYXhqb3BZcWlzaFJQNkVOM3dWb3p4QXNnMmhkT1NMRTRQTnp1MGlMRjI2NkdxNXZXeFdUeUM0QnE3TU1TQkxnM1hpN3ozUWw0SFZabzVJZU5wa1JCeEI5Q1lHWTNqOExldEVERWJJaTlydlo4OVVCNXhYTjI5UklvakNQZ3gyRngydEpKcHZzSFl2NmFNTl9uSi1vZno5aENRR0UzVENkdw?oc=5",
-      "source": "TradingView",
+      "title": "Peer to Peer Network (OTC:PTOP) Expands Recurring Revenue Model With Launch of AI-Powered MOBICARD(TM) Premium at $9.99 Per Month",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcnRzdkpVMGRWbGN0RlNfbUZFRERfN2NyOXVKTk5razdNRW1Ibno5RkVSWk9vcHktY21SY2lVaU9CbjcwU1EwYW82MDR1S1BwemtueTBBdGtEQy1BVWdZbGhfRXpnd0gwUTVqUWdndVZqam1Xalp2Y1FZUktteXdzam1UQzg3bUJYTHFGUHRoQ3pEdHhnT0pyTVQ4WHJuWkU0dExzc3M5Y1FrODdtU1l4STFVc2JvcFlidF9SWHgxbE5hS0hEM2pVTmx1NzlxR2NCWmtiVEt3Y01RWUdNckk0ZEtWZy13UGZWQzd6YldISC1TSTRC?oc=5",
+      "source": "Business Insider",
       "published": "2026-12-22T15:00:00Z",
       "summary": ""
     },
     {
-      "id": "645f112e27b0",
-      "topic": "strategy",
-      "title": "Datasea Expands U.S. AI Business Strategy Beyond Microdramas to Explore AI-Powered Gaming and Livestream Commerce with a U.S.-Based Company",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLUJLb2dudDZ5R0RLeU1BaTR0WXdFMnhNaEZZNGE2U0N6OHVGdThzdmxMWV8yaTNrbUY0U2psZ3RaR2dWcWxheWhDTTlBRmNJZ2I2Slp3R0ZHR2Z3MjBLSlU0d0NBbDloTG02LWdzVVNqekdmTlNndlVDUUNUekppQ0xVOHBwWGRpWVlwV0ZRYTRLRXMycmd5eUl3cGFwOXJDWnRzMVlEbFJKMmQwNVUxWHdwT201U3ZSOGlJVFFRT1g5XzFOWHNNVmZQN1R3UmUyZDdHTmRPWWQzX0FtS3BTYnJzbDhYMFR4MzdZc3ZRcFdRMXJvaTZ0d3hGeVk3MlU5N2pkMjd0LTFfOENxalJvV2RGYTE2WUFQX3JF?oc=5",
-      "source": "PR Newswire",
-      "published": "2026-12-22T14:51:00Z",
-      "summary": ""
-    },
-    {
-      "id": "7e73c86f8926",
-      "topic": "strategy",
-      "title": "Mercedes-Benz India to Launch New GLE and GLS SUVs on January 7, 2027",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTnVVa3pzWGdMVEV5cWFiT2xDeVNwUVcyWTYtNWVlaGYyMEN6S2FOZ2NNOWtHWXlVT3JkYmNiWUFSWnZxeVhiNkVrOUZBNkJsVjMyV2tWNmdOVjlIckhaQVdLei14VEE0RGktbzVxMkJVZWJ5eDVhUzJmUmZiS3hrZUlDRE9uSE1CS2hXUnM0d3ptYmkyRTVNUHJ3UkRIX2Jib2JoVGxna3BVSkNjYUxHanJERjZtd05lb2x4N29KV3IxTXpNa0FHSVQ3T01ndUNXaVU0eld0Y2JVR0Fxeml3MWRYdHoyeENmR0hSWG4tUjhkM0JVd1ZrUnhXUEtBRzI5Q3RGaWNTUk5jSXVnUjBZ?oc=5",
-      "source": "The CSR Journal",
-      "published": "2026-12-22T14:35:44Z",
-      "summary": ""
-    },
-    {
-      "id": "44215d497f0b",
+      "id": "f80cc2928a16",
       "topic": "performance",
-      "title": "Can Dollar General's Store Remodels Sustain Their Superior Returns?",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUkhDUDhsWTZ4SGJlQ3g4Z2dKYnEwcHROYWU4cENTT2FrTXJVcTdHa2w1MzA5a0xTajl4WXhzeld6STUwZlBwUERvU1VqWGtzY21OcVNCb05EcTh5eTJOQ3E0VER5MkRuZW8zdWxPN3dhQUdHdlJyeVpMdS1la1NhWmI5S1lUNjlnWWhKSEw4bnotT0YzaDBHdnM2bjlfQkhyR2psZ0haVzhKdGdNYUlhSy1oQ2hCOFBkMmhad1p2bw?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-22T14:02:00Z",
+      "title": "Tamra Wade Team Accelerates Southeast Expansion, Launches New Homes Academy",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ1pCWkRpY3llYlpjYzVYcFcyTGQ1Y0xaQklXdW9taS1iamt4Y2c1cDVyX0lPQWJLaEtiTEpKdHpWSVYySFBnQzFER0U3aWhKWHNtUUpibWlWblBzVXlubXV5QktBSFB5OWkzZjB2cEtKYmFEb0pNTzNEcFZwMlRwTVoxRV9iQlFKUmxmc2dSNzVNb1NfQlFnZlM4QmVjaVJfVnlFMm9XRkN3R2JGLWdZeFIzTHJfN2hNX0dkdTZGSU9KYnRSdWNJUzF3VU1kWDFNMGc?oc=5",
+      "source": "The Des Moines Register",
+      "published": "2026-12-22T14:56:11Z",
       "summary": ""
     },
     {
-      "id": "470f30564a3c",
-      "topic": "enterprise",
-      "title": "Gerry Dulac’s Steelers chat: Dec. 22, 2026",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXEwczdPaXpXSTlsbnQ5eEd4aFl1LUhkb0NheDJwVGJkWENNdm56dWlhdy1TZHo4Z0lUMHNSLWozRnFGU2hBM2RkY0RXaWFSd0NpVWMtck0wR194LXo4MWlWUW9DT296N1VsSG5LRjJoR1E5TlhleUJFNzE4VUlMNUtGenFidms5SmpNNjl1QkxOVGJiY0FiVEU4RWozVUs3OGhiOW9R?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-22T14:00:00Z",
+      "id": "c2401dfb663d",
+      "topic": "strategy",
+      "title": "Datasea Expands U.S. AI Business Strategy Beyond Microdramas to Explore AI-Powered Gaming and Livestream Commerce With a U.S.-Based Company",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2pZeU5qQk40REtLQ04tVU10bUw2YW5fdWJzMjA5SGhmUXVQS3ZnVUIwQUYzZF9Wb3VfTnV2bXFNcFVja0JCU3FLdjd1NWJicVF2a0gwNTdvZVUxb3NWelhUbXZVZm1KNDFhTkY2TlNEQS1WRGdhNVJwV2F3akZUdFBYRHFlVV90ck85M3ZBck8wLVlsS0xVUWRaQVRjZVllaDdha0xQdlVVbWZfcV9iT2tRYw?oc=5",
+      "source": "Moomoo",
+      "published": "2026-12-22T14:51:00Z",
       "summary": ""
     },
     {
@@ -1136,12 +1469,30 @@
       "summary": ""
     },
     {
+      "id": "470f30564a3c",
+      "topic": "enterprise",
+      "title": "Gerry Dulac’s Steelers chat: Dec. 22, 2026",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXEwczdPaXpXSTlsbnQ5eEd4aFl1LUhkb0NheDJwVGJkWENNdm56dWlhdy1TZHo4Z0lUMHNSLWozRnFGU2hBM2RkY0RXaWFSd0NpVWMtck0wR194LXo4MWlWUW9DT296N1VsSG5LRjJoR1E5TlhleUJFNzE4VUlMNUtGenFidms5SmpNNjl1QkxOVGJiY0FiVEU4RWozVUs3OGhiOW9R?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-22T14:00:00Z",
+      "summary": ""
+    },
+    {
       "id": "fa306edf5acd",
       "topic": "accounts",
       "title": "Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2xDLTJPUkMxVTN3Uk1nQUF0YklPendVQnRwQ0JobkU3c3hkeXZNU29GXzVscVBFRkRVWW9Ga3BoVkI4YnZ2OXEtRE9wdmRab3daaDhnUUUyVm4wSnpTZmw5SEk3elFiT2F2N3R0U21iR3huMjk3TWRyUFF4RmZzYndHb1hYR283NzRTRURxbVpHRnFk?oc=5",
       "source": "The Recursive",
       "published": "2026-12-22T13:59:16Z",
+      "summary": ""
+    },
+    {
+      "id": "72dfd7cd9002",
+      "topic": "performance",
+      "title": "U2’s Big Comeback Falls Flat as Bono Faces Criticism — Insider",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fOUJfLW9xMmZhLUVqcmhPa3RzVnJuWFdFS2RrRC15bTZ3UC1BSzV6TmFmWFNpSEE2NTNleEhRbGpFSkxrNXp5R1lpcUpiWVcyNVRNREFTMlBTaTlBZVhnSGJPOXpQODJYNlp4TFd6b2ZrTEU0N28taEZB?oc=5",
+      "source": "AOL.com",
+      "published": "2026-12-22T13:55:17Z",
       "summary": ""
     },
     {
@@ -1190,30 +1541,12 @@
       "summary": ""
     },
     {
-      "id": "4af2aef0382f",
-      "topic": "strategy",
-      "title": "IIM Ahmedabad Opens Admissions for 26th Batch of Flagship General Management Programme",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMF9jQ3F1cF9RNjVPSFFJNFBlRmUyZTZKUWpkVGVpQlRadk5fNU8xLWxNekVXWkItMkdiMDZaZUhoYWxBUWt4V1hpSkJsMTM5cXY2cEZfNkZsRjRtVlN4LV8yMWpVX3o4ZWc3Y0pBWlJGWU52UGFMY3dXTnh0aDBCX3dYVkU3aXNsRFF3Uktwb2Y3aTh5QmdOSzUtbV93cXNtVjllTzloemJ1SE45NldwRGpkZjd1ZkJMNzhKUVpoU1h6aUMwbGNSczd6YTJiWUpramNOQmVn?oc=5",
-      "source": "Entrepreneur India",
-      "published": "2026-12-22T12:36:49Z",
-      "summary": ""
-    },
-    {
       "id": "dc8254ea7957",
       "topic": "branding",
       "title": "EasiCoin Rebrands as EasyCoin, Launches Global Quantum Cryptography Lab",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcGQtODFnTkRtRHRzRjkzWU15U0tobFpyMkFyNzRmaHQycDhfVWlCVU90RlhTQkt3Nzg2dG50eUdMNzBDUy1wMVQ4b1lyUlRYNWpmYnBsQUdDYy0zWTVza1NRZjEwejRaYzVoSERPd2cySU4xQnNVRklyd0pSeUlOamVSNjEyWEd3OWlMLTJJbGtNTm5MWm1pU2NPTDk0YnYxTlJ5emR3RnVHeE02VUVWQ0RtaTRXRDFPMjFUSmlCM1lYejhYcEZZNDEtbmRlU2tFamVXdUtzZFdOUUhQ0gHiAUFVX3lxTE9SOGxtRXEwUERjODQ2eW1HdmVrVWRPWFpPRERoS0tyYThYSEQyNUdGRUFXaFZ1Snl6RjdsRVI1d19zZmJPcDMzSlZSbHk3ZHJqOHd1V3NhM0FlcWlpcDVQUS13b3hzSHE4YUxWbXFoenBRb0VUb3hBZWdCbGpwMlMtYk16eGUwYzBhR1psMGlnUHdvQjBOTHFPazIyQVhqSklfN2tpVVIyajRrWmRhVE1CZm1DempHalQ4clFFYXl0LU5oLTYxY0V3UHdxXzRhM2Z1U256YlNJYnI5Z0w5MUg3MVE?oc=5",
       "source": "The Manila Times",
       "published": "2026-12-22T12:29:36Z",
-      "summary": ""
-    },
-    {
-      "id": "2ef220926e64",
-      "topic": "strategy",
-      "title": "Chief Product & Corporate Strategy Officer Karthik Suri Sold A Bunch Of Shares In Sprinklr",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUldvbGpLTmJqM2JYdElvS1U3RXpCbDcxMVRzVHpteEp6Rkk3eHJpVHVhbkRiZlhVczNUdm9YMUQtSEJoT0pwLUE3V0VpMkViSDduM2prRHlVTzZEZXhISjdNeDdMT2NpY3doNnFwenZ2bDlRN3JtejJrX0UtWUR4U3V5VTJlWnFMVVJhSmRySVo4MlFNLXZpUm1EbkpoNFhXdkg5V0NzdFpCUkRpWmJtZ21yU0tNcmtPMDQyLUhZQWFrZ9IBxwFBVV95cUxNRVJQbzRITm1jbzBidlZpQnphLVFWWWxWLUFJcXlPQU9XbHowOUNTUHc5Y2RZcy00VkkzOTFCaTg5YjNEOGlWd1VTR0g5NDVCdnRRanh6YVZzU3RqMHZ5dmpuYVUxa0VyNDJHV0tTRjlGX3RVc0w5X25OWl9UNnlhX2Y1Y1N1R052Wm5LRENfd2tRRGJRR1VRSWZ1eGR1aHR5dTIzMGgwZk9lRFNBVlNlUjQ2b1BpVHJoNUZ0TTZ2aHotYWNPWC1F?oc=5",
-      "source": "Simply Wall St",
-      "published": "2026-12-22T12:20:40Z",
       "summary": ""
     },
     {
@@ -1262,12 +1595,12 @@
       "summary": ""
     },
     {
-      "id": "ef2bd20e5309",
-      "topic": "strategy",
-      "title": "Revenue growth alone is not enough; businesses must also control their cash flow.",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzN6NnpvMmRnSUZRN2p4Mnl5RGdWVGp0ZElWbUMyVVh2TzJTZEJVaWdwbzNiMTN1c3VvMEE3eEMzMkZjc2k0cnc0QWtpMUdSbENPc3daeFBzV0lZZXdObHUtVjVsRzQwN2FaZzhHRGhqejBjQnZ6R0NRcl85RzduQXBRRWlyeHlHaHBxdEdNV0xZMVlmMXc?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-22T08:15:00Z",
+      "id": "a398191612e8",
+      "topic": "branding",
+      "title": "Design Womb - Branding That Makes Sense",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tYWFUR3VHQ2lDaEE2UmRrU29WTDlCQVVVVXBReTM1YXBhZHUwMVFVRzRkVVJPSy1ZZ2E3RUtMTVhnTEQxM1E?oc=5",
+      "source": "yespress.io",
+      "published": "2026-12-22T08:00:00Z",
       "summary": ""
     },
     {
@@ -1276,15 +1609,6 @@
       "title": "Is Restore Britain on 3% or 8%? It depends how you ask | Prolific",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0UW1MSUhyUnFReXhoNnpSRzhOa002ejJmbWxVcjZ0ZS1lY25aZHBPSkZyZC1IeW9zSTY0?oc=5",
       "source": "Howl.link",
-      "published": "2026-12-22T08:00:00Z",
-      "summary": ""
-    },
-    {
-      "id": "a398191612e8",
-      "topic": "branding",
-      "title": "Design Womb - Branding That Makes Sense",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tYWFUR3VHQ2lDaEE2UmRrU29WTDlCQVVVVXBReTM1YXBhZHUwMVFVRzRkVVJPSy1ZZ2E3RUtMTVhnTEQxM1E?oc=5",
-      "source": "yespress.io",
       "published": "2026-12-22T08:00:00Z",
       "summary": ""
     },
@@ -1313,33 +1637,6 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZeEQyLS1NNXhIRGJ1dGVDVEdUaS1CTXVkeVZKVXRnbFlSbncyeUJFLVlJTmN5b0RJQ19NSnh3bGp2d0VGaTVQQUlYT004TUVIUVZEc3dSVVJTaWJKTFk2SjloTjRsZDNScXFjUm1IWXk?oc=5",
       "source": "머니투데이",
       "published": "2026-12-22T06:29:05Z",
-      "summary": ""
-    },
-    {
-      "id": "28f228999c7b",
-      "topic": "strategy",
-      "title": "Riese & Müller cuts the price of its most popular e-bikes",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNHhvSWk1bGpzV1pCXzJzcjR1ZmI5WWhKSDNkRkNRRTJEY3ZBdTZfeHA5ckZob2FqU1ktRklIaUI4RlVSZUFXVmFCRHB6cEp5NzZ4NExXMzJYRkZQUlNIWXZEbGdXVzVzUW43MlkxQTFvczlFc1VKTWV1VV9RNFFJSEk1azA0bHNGVEluZEExemktRGpWSENZQ2steXlzNkNXWVE?oc=5",
-      "source": "Foro3D",
-      "published": "2026-12-22T05:40:44Z",
-      "summary": ""
-    },
-    {
-      "id": "474e171322b8",
-      "topic": "strategy",
-      "title": "CJ Logistics \"Targets 10-15% Annual Revenue and Operating Profit Growth for Three Years\"",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RbTRCdmpRd1NDbkViRlpwZmcyOWNQaWpTWFUzbmh0UFZLcG9jSTNiOWhva29vcEZQV2FRX0NrNE5PLUZoaV9SUzU4eFh4UjdoQjVQNWhhZmRKWWVVVUk2aDY3NThLSElwRXd0b0Zudm5QREwxRmc?oc=5",
-      "source": "아시아경제",
-      "published": "2026-12-22T05:28:12Z",
-      "summary": ""
-    },
-    {
-      "id": "0c26cd839307",
-      "topic": "strategy",
-      "title": "CJ Logistics targets double-digit sales, profit growth through 2029",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ObWVsX1ptUy1reWZGYkxKMUVyNXJFR2F1OWlXVnZTc29aNWsyMDlRbEJ1VXc5UWZ1YmdUakRwUURJNVQtWGlVRk01WFpwMjVaZ1ZhUER3?oc=5",
-      "source": "헤럴드경제",
-      "published": "2026-12-22T05:11:01Z",
       "summary": ""
     },
     {
@@ -1388,57 +1685,12 @@
       "summary": ""
     },
     {
-      "id": "e0faea1e14ad",
-      "topic": "strategy",
-      "title": "Ondo Finance Seeks New CEO, Keeps Existing Business Strategy",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WejFiRnhpbzVheURxNXJGSmtyWUI4cklLa0J5ald1VEVyd3pCak5UbTMwMmRkbU43TWNuTl9Gd0pnN1VSTUNaQUQ0TEs2Mjk1dGR1RQ?oc=5",
-      "source": "bloomingbit",
-      "published": "2026-12-22T02:49:27Z",
-      "summary": ""
-    },
-    {
-      "id": "79817cf8abfd",
-      "topic": "branding",
-      "title": "Athlete Personal Branding and NIL: The 2026 Playbook",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZMHpDRjM2Y2o2aXJtX3loeGdfZmVoV2xmRERLenVVWFQxREtTT3c1aGtzaWhSZTVFY1JUQ3NDSlVPbmgwVWplUkZyYjNqZFB6R2FkTnVPc2puS0ZfbDI4cE5LWlNDMkQ4UWhxMkx5WmFGUQ?oc=5",
-      "source": "Everything-PR",
-      "published": "2026-12-22T02:35:00Z",
-      "summary": ""
-    },
-    {
       "id": "b8428f9667e6",
       "topic": "enterprise",
       "title": "Mike Scher - Co-founder and Former CEO, FRONTLINE Selling",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SbnYtX2gtTHZXZFBhMFM1Q3VlRGtGcmxTS1h0emNMclFHcUZWN1M2TGNiWDlfR09QZmxmaDVQcWVIM2FT?oc=5",
       "source": "yespress.io",
       "published": "2026-12-22T02:09:21Z",
-      "summary": ""
-    },
-    {
-      "id": "38f42b37f22e",
-      "topic": "performance",
-      "title": "The new sales playbook: How AI is changing pipeline and revenue management",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWWZFaGw4VGs0Yk9MYnhfSHVrUWxOM1FHU0ROb192VGdVOEFJUzNLelVwczJaQmtUWlBiNUs2ZzZYX0FKWXBPT0tONWhrT3NxeEV2RnpqcEVnWHRjcURqRHRjbzJibmo4WEQxeDlaMmV0MVZTbVVKaFpvLVR1T2tsdlphT2R1Y0hGSzVQREJmdGtRbGJ3RGdpZ2lic1NmcTVmZ0tXRW5sWmw0Sy14MHBRZDlhSXNOWVpvSlowZ0ZidGNxVFMweFVncTVLTmZPdW1rOWdXQmJBRkVhYXUteHJucmx5MTh2Y1ZwSjJJ0gHwAUFVX3lxTE9iMnR6NjY4N0pROGpQUGNyTVBHbWN3QXB3NGhjT0tMUUFQcER0OF95Y0hnS0ljRDlNSWhvbmFBUXBLeHJRUkVDek5PVm5SWnpCRGxEWV9yUDUweGhXNWNzcVI0QTBXejZJMVA5MF8tekJFRERyN3hTY09TNlBuYkgzSkhDWHJuTnZnWURRejBOb0ozUEJycTFXVHF1YmV4elNmWmFaN1RXWGtQbGJ4cEotM3JMcWItN2xnZlRocG9FTGxmc0I1ZDdNMHQtVXR5YWVHUmxGZTRrUDVlUnJ6bXl4clVCRzMyYXhxSnk1SWxoYg?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-22T01:30:00Z",
-      "summary": ""
-    },
-    {
-      "id": "76a66a0a874e",
-      "topic": "performance",
-      "title": "HENDERSON LAND Sells 3,600+ Units YTD with Sales Topping HKD44B",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yMFpQcjlQWDJ4clFrbTdrRU9Dc0VINlpZZ1VHU25HQUdQS0xBbW94S0w3dHhHSkNDUDEzVkhlRjR2MUx3c3lUc0Rlc0RKRkE5Vll4S0tUZXlsM1ZXRWNsSDh5ZDdXal9SZXZRQ1NSaFM?oc=5",
-      "source": "AASTOCKS.com",
-      "published": "2026-12-22T01:24:00Z",
-      "summary": ""
-    },
-    {
-      "id": "2ff8e898bc87",
-      "topic": "branding",
-      "title": "\"Global Strategy Reflected\"... KFC Opens 'KFC MUSE' in Sinsa, Seoul",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zT2V2SWFuWklETkd4TEdsMldoZEs1bVhEb1d1VU5ZNTVMLUhHR1FDMTB4NWFEVFZKUVNSMTViY1YwMnl3NUxmMXlMbnBKVXFHcURFeDI0WXNFUmNUQVFpbTdXSk0?oc=5",
-      "source": "아시아경제",
-      "published": "2026-12-21T23:42:47Z",
       "summary": ""
     },
     {
@@ -1451,21 +1703,12 @@
       "summary": ""
     },
     {
-      "id": "d74d23e4d137",
-      "topic": "performance",
-      "title": "Middle East’s first A330P2F begins flying with Etihad",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlBNZmUzYXVTaTZkTUg2NUZLUmJTdVVVSFhaUzN2aGt6REtLUHVUREp6cmREajFXOGhxUVQyNVZ1dGFZa3pVWkVKbS1TdG9hYU5DU3d6WlBrWDFfem9uWWdlbjZPTVpPNFViRTJMYllGTzBnSkI4akdjNkhZeUlacXQ5eWFfYnZySFk1cF9NdjI0NUVIbWs4?oc=5",
-      "source": "Cargo Facts",
-      "published": "2026-12-21T21:56:36Z",
-      "summary": ""
-    },
-    {
-      "id": "e6836116a7d1",
-      "topic": "strategy",
-      "title": "Editas Medicine Enhances Board of Directors With Appointment of Amol Chaubal",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMVpNc2FaWi0wRnBVYmVWd3ltWWdMMWhlbDBrX0ZGY1lFTnpzeXZxc2RoMHJhaXYxbWRtTFFmM0dBWVM2b2FONTlOTUtCN1h0RE5mOVd4WFlVdTAyRXRzNDBuOXREM0YyYXhqbkFDaWdFUHlIejRrQWJFZXFZWTFFWXNjQVJraEQza1Y0bjNGaHJ3bHpKWHRPZzU2NWs3M2tkOUN5SFM0WHVLbXU2X0lnZVcyVVZ5Y01vZHo5a1ZlOXNOMlF5NTFaSzFMTjZFcmg3a2U2OFdXSEZVd3lXeTNKVW9qT3NKTnZ0YXIzaA?oc=5",
-      "source": "Business Insider",
-      "published": "2026-12-21T21:01:00Z",
+      "id": "84efe07bb688",
+      "topic": "enterprise",
+      "title": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOXzlJYmNWZ3J0NUxWQmQwclZ0ai1wM1FCTnZtb3puQkRzZHNHeWhkOHdULV9POTk1RHgxMVlrNjFpMjFzenByTDlUdFpQOU5JbDZZU2pjNUs2V0diOWlsSnNxLXFqelF5djQ3T2dHeGx1YjkxQXE2MVJENTRQaDZhZ2VseTBTZV9qa2t1dWpseEtNZGlDd1VIUUR5Q1FiUWEtc3BQUjhNekZnZkxZS2JqZzJ3VmtqWVczVVE?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-21T20:47:00Z",
       "summary": ""
     },
     {
@@ -1478,12 +1721,12 @@
       "summary": ""
     },
     {
-      "id": "d9d69a38e4cc",
-      "topic": "performance",
-      "title": "Rokmaster Closes $300,000 Flow-Through Private Placement",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVFpodjdPblRmWlM1UFRlcS04UUhqc20yMzR1ckxFMmZCUVpkazAydXRkeGhodHVXSDgxUnp2aUxucFgxd0FCbC1UajJtZG44aE5tcUNYYjI2NmpVM0xYOUdRdTYyc1BsYlkzMHEtVlBUaFhHOEhCNmhNUFVFRXZZZTRkSDJDYm1FWGhsb3VNYURGZ3pKLThTTUIwV3Rha0d1VW1SdjZRTUZPZDA2VW1PeGtiYmRoeV9vR2JxYUpOYm5FY1hkejgtcnZsc1Rnb3pNOWc?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-12-21T19:44:00Z",
+      "id": "299e2338a245",
+      "topic": "enterprise",
+      "title": "Pitt Chancellor Joan Gabel and other administrators get raises as revenue decreases",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemlrbFdsbUZfYnEweDlOcnN1MTZocW11U2s0WWFKdlBhZ1dGVk5jN1NRWUhpMEFkaEtTaGUwcWRBSEtWaDlNSnQyUVV1UkJVZjFmRnc5RVk0Z1JHZmJ5QjNSTXBRMXdZZTF5akN4dWJISmVDdWNwbU4wRGFoVC1lUVRUNnNZUk15c0doTzFIWGZuWXVid3JzaF9kZDFSeHNOYS10MVFSRHo3bnBsdi1UWEQyaFdCazd3c3c?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-21T20:21:00Z",
       "summary": ""
     },
     {
@@ -1505,30 +1748,12 @@
       "summary": ""
     },
     {
-      "id": "fe6819b5f715",
-      "topic": "enterprise",
-      "title": "Kim Griffith Appointed as Vice President, Enterprise Sales Capabilities & Transformation at The Campbell’s Company",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQy0wRmZFMzRRdlRqS0xkVjlkcHgxLXBPNU9FTUhydjlIeFZkV3JnUkJZWHZVamh4eVpuQWhlMVk3QThkeGIzWFJ1S3RaRjhYNmczdS1aN2FCVmNqMzRPQTN6Z1pXT0RELWZ4OTNWVjVxTnNZNklJYl9ZOWdzTnBUUjB1UEhGZU1PTWFxVEFtMTFFZDctRHFVYi1KR1ozb0pVUkpyUlRfV1V1bEtkUGRNaGRQMTBEdHdWM2xIMVpjX2FfaHJUeVdseG9R?oc=5",
-      "source": "https://hrtoday.in/",
-      "published": "2026-12-21T17:13:03Z",
-      "summary": ""
-    },
-    {
       "id": "5ade46b17e73",
       "topic": "accounts",
       "title": "Anthropic: Why I'm Buying Into The Next Growth Phase (NASDAQ:ANT)",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUM3Y2lka0lnV1J6bWRHTXgyNUgxUjhKdUt1S1hLS05kaVVFaHk4aUJtNmpldENYTlZVdU5vZjcxNDFBM09fbE5rV1lHelVXR0gzMERQYUs3cnNLMVBtMDRDYlJndkhmMVl2S1F4bDlFMXA3c2d6am5jYjFqVFV4VDJMZGhVWWpnS3lOMjJlUm1PUHhwSVE?oc=5",
       "source": "Seeking Alpha",
       "published": "2026-12-21T16:38:27Z",
-      "summary": ""
-    },
-    {
-      "id": "ad32c4f8a424",
-      "topic": "branding",
-      "title": "Elora launches in bid to quantify brand consistency",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUVhcmRFQzNMMUhsd3VxVnBoWk5IWks0bVducXFQMktzemFSMF93OGxXckdjdDVGb1V2MDlHOEQxbkpmUEZ4d1BvNUNXdFhHelRsNGlaSkNXQ3ZVQ1N2RFpKRVA4YkRZUUlSeXljWVFjR2NXZjh6b21pbkVmZmtfMHZTdDdhMV83RFdURG5RMU1Semw5Qy1kb2RmSU5xXy00SzZSajBUeks?oc=5",
-      "source": "Research Live",
-      "published": "2026-12-21T15:21:03Z",
       "summary": ""
     },
     {
@@ -1577,42 +1802,6 @@
       "summary": ""
     },
     {
-      "id": "7b9023b260d8",
-      "topic": "branding",
-      "title": "Andrew Garson Scholarship for Digital Marketing Professionals Opens Applications to Undergraduate Students Nationwide",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxObDZBV3hjSjAxR1d5V2NuUVd1M25POElQR0sycDdQR0JKV0VOMENyMUJSQmlhbXBaaF9reTZxVDVxSEp3T0dLRXliLUt2UnZMdW5Oa2owT1MyX3dsUkVXOGZaY3R6SzN2MEJ0cWRuU3VtT1dkMnRDQ3JCRXUyMk5vRW45MFBRR2Q0ZkFkMWV5V0FIam5fcUxLMDU4c3V4WDNIU1NIS0dfR2V2Q2s3U19sWVA2Rmc3TzdyV0lpcHZRdDV2OS1TQlNWU1hzQ3gyY3hMNW1qNkMyZ3VvbGJiZjZhUnF3eFJyWTBBQ2VocXM2Ykh2eGN2Sko0TXdYa05ma3FGYTZaUjBnUERJMmdrRXRBUTI3eDlQOUZ3N1VjVzl5dTRrR1U?oc=5",
-      "source": "Business Insider",
-      "published": "2026-12-21T13:34:00Z",
-      "summary": ""
-    },
-    {
-      "id": "814a6caa6bd1",
-      "topic": "performance",
-      "title": "Aditya Sharma joins InMobi as global revenue operations director",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclU3TXVlTHhHU2JOS3M4MkdOWFVBSFhRNFZWSzM3bmFwNWJqcUI1cW1fVWhlQWJmSk1haFZwaXBLcThuTnVGN1B0bzZwWVdPckhCR0owVTdpTXdRcFNGdHVQdW54aVRKWEdNbVFJa2xEUFFsR3Z5b1ZSSXNsRlEwdjdLUWUtcDZZNWsxZVFTUWFIRWpTNkk4bFVnYktaU2NPQzhDRmdIVzZ5Y1otYzVkYmlMcnUtNG1uSUw4NGprRkNzU3ZWMzg0?oc=5",
-      "source": "Campaign India",
-      "published": "2026-12-21T13:21:34Z",
-      "summary": ""
-    },
-    {
-      "id": "44ec1d5ef946",
-      "topic": "branding",
-      "title": "International SEO Consultant Ana Precup Shares DIVA Framework For Personal Branding And AI Search Visibility",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbWZOVHRvS05oNkJ0WWlRcWZfOC1sSjV1UU9pbWpvLU1EMEhGX1lWNzZWemlNQ3hoSlBLUzMyVDBvbi11aDVZSHV3MWQ2RFhiNDNqNmVRaXhTYlh4bFhVdVBtcHdld1hPVk53Mm5qM3U0NEJMZGo0Q1FHNFJjQ1daTDUyS1VVeWFwZjM4SkhqQWItYXdYdm1Gd2Q3dkh6SlVZdTl0aWdoWXNxRzcyNkJwM28zd1lDamFOeGwtZG1Yb0xOQW1Bc3JiU3RfMVRnVDMtd0RUcjVmMHhWOEdxcW9tSGU1emI?oc=5",
-      "source": "EIN News",
-      "published": "2026-12-21T12:58:00Z",
-      "summary": ""
-    },
-    {
-      "id": "0e772cc0af61",
-      "topic": "performance",
-      "title": "QNET showcases certified and innovative products at Koforidua expo",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRkJ1VE93MWNiRUhrMHVzTmJFN29jb1NOWkZ6MWlvWldIRW1wRHBZaXVsTHh4TnotUHF0eVg0ci1WYWpIMWVlcmtlSW13LUp5NmUyc0Z2OWJsc0JCZFdfaWRWLUJMZk1jMUFZVl9tZkNaZkJBRFl2aFhDMVBUUUdmR1dtcFlQY3MwUzQ0T0JBdC1oZ0Y4V3NnSEJPcw?oc=5",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T12:46:40Z",
-      "summary": ""
-    },
-    {
       "id": "9bcc3d011c6c",
       "topic": "accounts",
       "title": "Guide to AI CRMs for Small Businesses",
@@ -1649,48 +1838,12 @@
       "summary": ""
     },
     {
-      "id": "fc4ebc471310",
-      "topic": "performance",
-      "title": "Google’s Aditya Sharma appointed Director, Global Revenue Operations at InMobi",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOEY1VEVSSXBZMDA2bE44M2hqV3oydFE2VWVXeTItd0FQdnZZXzZUQThPcllLQ3hITVZXNGgwWFVINEVVcUNSSGJHS3dESEo4RWtfemNaeXB1NDAxNDdwLS13OTZQR1k3SkhwZE9jTlBpc2RwTzJJWlBJM0YzbWdqMktuekZubGZUR3ZRM19wRl80bEdGWHNqeE5BdERwbUhYSUcyMTRaRGJQOTRmZl8yLVgzVTNPblVPVjZydWxjc0hhb0pndmg2SE1ONHVXei1ZSXFrMWlQSQ?oc=5",
-      "source": "Exchange4Media",
-      "published": "2026-12-21T10:22:16Z",
-      "summary": ""
-    },
-    {
-      "id": "e43d9486d8a7",
-      "topic": "branding",
-      "title": "Inarticulate pushback",
-      "link": "https://seths.blog/2026/12/inarticulate-pushback/",
-      "source": "Seth's Blog",
-      "published": "2026-12-21T10:03:00Z",
-      "summary": "Dominant systems stick around. They create their own normal, and invisibly embed in a culture that allows them to persist. When forced to change (because of technology, edict or network effects), it’s inevitable that the constituents of the system fight for the status quo. The…"
-    },
-    {
-      "id": "320050e9bf16",
-      "topic": "branding",
-      "title": "How does a holiday ad referencing an old show or movie actually come together?",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVI1TXJZNENBWVNSOXVoZUk2RWdRNFNXZUc2bUFNbVBvSmhIT1RabHVPeHVub3l5TWJVSFVKZzktNzFlbW9GbXhQaFZFbmxwajhodW9zcjBvbElxY0RuMmpYeXVvT2NfMG9JV0hiLWJDZHdpMWlybDFJaEU1bGJrN1ExZ2tQS1dEUGNtbE9SQklKSnJYMDVyN05SMmY?oc=5",
-      "source": "Marketing Brew",
-      "published": "2026-12-21T10:00:00Z",
-      "summary": ""
-    },
-    {
       "id": "3df4188c6889",
       "topic": "accounts",
       "title": "Smart Digital deploys surveillance camera systems in minutes",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYWplNHJwWUl3d0RwdDNiWG9wNC1KRWozMllwckZTam93LVlPeFRyV2NnT3lvWENZRlVpTmhzb3VWcThFdjVzNWNlQTBEb1ZlQVFGclpvbzlVSzl3bUtYaEJzNFJka3p0eEpnVm1UbFhGOUZnRi1CYTYwX2t6Z2ZROGRXN2dyQnZoMTBfN0lVOXAtdllvVmNrd2lOSE9velNwOUlSZVNwTkc0TVBXaTdvZnZ5VFJsOGpRdU1wa3RvcnAwWk0?oc=5",
       "source": "Verizon",
       "published": "2026-12-21T09:47:18Z",
-      "summary": ""
-    },
-    {
-      "id": "e91a717c14af",
-      "topic": "branding",
-      "title": "Five Lessons from over 30 CMOs — LBB",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RT3Z6SjE1aHNKTVRNYnpUWHFZbTJkSDNTTDlRMTNhSVlaRTZiVVhRZUpEczloSXBpVzdhTndyek00cEstNWUxSlg1X203a21VWFBOTElrY1dVN0xYdUF3OGVvOFBpUkZt?oc=5",
-      "source": "LBB - Little Black Book",
-      "published": "2026-12-21T09:34:39Z",
       "summary": ""
     },
     {
@@ -1712,15 +1865,6 @@
       "summary": ""
     },
     {
-      "id": "2abfb6e24afa",
-      "topic": "enterprise",
-      "title": "Ankur Gulla Joins Databricks as Head of India Sales for Traditional Enterprises - Global HR News & Updates",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQlhMY2d2OFUxWGw1U1RrMmZuaGdTLUh4QjVTQlJ2UjNScWdDS01jRFFJMmtVMy1WRC1tR3pFakNadEI3TTEzd2tSenR3anRpX2h4NF9tdUlpM01mVmpSQVFNRFNTclNmWU1QSmE5c2VYX3hvWTZveVMyVGpZTTloNk9qX2hsU2FySktEQkhhckRKalN3ZTF0MkZ6ZkR6NlBo?oc=5",
-      "source": "https://hrtoday.in/",
-      "published": "2026-12-21T04:36:14Z",
-      "summary": ""
-    },
-    {
       "id": "8a5598cf085c",
       "topic": "enterprise",
       "title": "Alcoa Boys' Varsity Baseball Schedule & Scores 2018-2019",
@@ -1736,24 +1880,6 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU2dyMFl4c25tdFRpU3VleS1yQ25QZmxRbzJaNjIwaGJZT1pUb19seVVIOWhNZ0RmLS14VVVuOWIwdXhzNVVaVk1xSU8tR3VuQ1U0NFVFOUdweHVzdzJrekFyM3VvQS1VQ0pQa2lqUXlCR2NVOExzY1lVdHRRUll0MTNSY1QtMFZ1aERxQzNQOW1Zc2F6ZjZyRS1CYTBwZ2p1Z0FjWTQyWnEtZHQtZEo4X2Rn?oc=5",
       "source": "The Urban Developer",
       "published": "2026-12-21T03:15:39Z",
-      "summary": ""
-    },
-    {
-      "id": "cf9e07b7bd72",
-      "topic": "accounts",
-      "title": "Sonova Group appoints Zihao Chua as Director, Regional Talent Partner for APAC",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0dyQUoyVWw1YVlFOFRnTEZpWTFvT3RSZC1penJFRGg3MVBoVy1ib2twUnhuNXpvOUcwbmdycGJSdl9OMGw2U2xoVzZQd2ZQeWIyT1BmdkI4ZU5LOE1McTFHVXZZaGNIWFFlRWlhZVBveE1TUk9OWjlSZ3M5NzM5d2pWX2NkbVZNZWFYLW9XSFQ3RGYydFUzR29NYll1N2VyX1dvZG5XMTlyTlFnSER6NXVoZTJEZWhySlNIa1E2a0dxMTNIR3g1V0IzWkozOC1jQlBB?oc=5",
-      "source": "People Matters Global",
-      "published": "2026-12-21T02:44:52Z",
-      "summary": ""
-    },
-    {
-      "id": "c9dc0a926485",
-      "topic": "accounts",
-      "title": "Userflow - Software That Explains Itself",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9aZnVQdFNkZG5ibzQwRlNBX3pmUVIySXVfVXUzakgwa0Q3cHo0WVV2eEM2cE1aSmlJMzZKcTF3X0tCdw?oc=5",
-      "source": "yespress.io",
-      "published": "2026-12-21T01:08:21Z",
       "summary": ""
     },
     {
@@ -1784,12 +1910,12 @@
       "summary": ""
     },
     {
-      "id": "1b7e5ec8d91c",
-      "topic": "accounts",
-      "title": "Sprint to Success: Conversations with software leaders - Kasada",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44VGNkS2dxNkdNeTFpSGFQQXF0OWVENGhUb21Iam5xeHZCVkctSVZJWWpjb1F0LTB3cDFmOVRWU0FOZ1UyQlZ0cThYMDRPY1dHcTJCVzBqTVhtbWxoV1Rv?oc=5",
-      "source": "Amazon Web Services",
-      "published": "2026-12-20T14:47:06Z",
+      "id": "694747cad1fc",
+      "topic": "enterprise",
+      "title": "Antti Niemi, 1st Finland-born goalie to win Stanley Cup, dies at 43",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR1VGNXk2NFphWlRNaHBrRzcyOEpRUkVSdmdqbGFBS1Y1OE1CbHl1MlVvRnJ2VGdqSnI4cXlmbWVuY0NIa3ZOeG82S3NtWndsX2p6ZGpYWmQtVEtXaVBsNWtMbVFPeW9nMk1fUHVDRmJQWTFwUE5pMDlHcFczSEpkeXA4bGQ0ellLVlNZ?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "published": "2026-12-20T15:03:00Z",
       "summary": ""
     },
     {
@@ -1820,138 +1946,12 @@
       "summary": ""
     },
     {
-      "id": "9aed5a2d66b5",
-      "topic": "enterprise",
-      "title": "Riverview Boys' Varsity Baseball Schedule & Scores 2012-2013",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFNWTVk0d3l1UVZqRllYMUZEOV9KclhReUFqX3p2UG9KMnRrT1pzS1c5Z3dNcFZXczZLd2pnUjhjMmpHQWN6dzZ3bGljbjZOeFI4RUtPTTd1QlNRYTNiWjJJZFg5UWRfNFQ4a2lvX1RqSTVGMnlOTzlqaXhnMHRRNkpUYkZRRmhCLVozdW94bFNCTFNSWHhBc0dOVEwzOUVFcUtrcXhhcVdDZUM1OVFBYndubUVueFFEMC0zSw?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-20T02:33:20Z",
-      "summary": ""
-    },
-    {
-      "id": "d350b2186133",
-      "topic": "enterprise",
-      "title": "Washington Boys' Varsity Baseball Schedule & Scores 2019-2020",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPekZPUUJFdmJJS1ZBUTJHYlNJV052ZWcwNUpuWkc5VHpWQ25TNDROaTdTX0RCenlWOXk5bmQtUWRWOC1LVmRrcTJvMlNPZk9NSEFZYzk0bnpKTHloVWowSGlpRXN0RjZwN3pERUl0eWY1V3lYOFJMVkNiMmxHcmlTU0Z1My1rZTVrT3FleVN5U25Bam9rX2dyTFNQeGQtbmxVbl81elhDMG00YTIxUzd3UGdqeG9iTndnWFNWdw?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-20T02:02:39Z",
-      "summary": ""
-    },
-    {
       "id": "3b4738efa46b",
       "topic": "territory",
       "title": "ZS - Consulting, Analytics and Software",
       "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE0zMGNSWk9DVGZtT0hmc1lySkRyMWIwYy1yVEowQ0djNlhpaGg1eE0zVFlkbEU4WkRIM2c?oc=5",
       "source": "yespress.io",
       "published": "2026-12-19T23:37:48Z",
-      "summary": ""
-    },
-    {
-      "id": "81632813223b",
-      "topic": "enterprise",
-      "title": "Rhode Island factory creates White House ornament",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTkpmTnd1dXAwSXY5dXlwUWsxbGU0M3BnbWRYejRsZE9xMmloaVloSy1TLU45bUplU2lGQVFrd0M0ak55NEF1T200aWFNR3NzR3BrNzVOTDVmenA1TWxFWUZBV0NpLXZ3dDF1a2c5SEp1RTdnNElHcmhudGFYM1NhblBIdWRtZmdsZWxtc25DX21WR2hJNkdELUZzUmMxTHc4M0RBS1Y1MzB5ODV1RWxhVmFn?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T21:26:00Z",
-      "summary": ""
-    },
-    {
-      "id": "7cbfdd6eab16",
-      "topic": "enterprise",
-      "title": "Springfield Cardinal O'Hara Football Schedule & Scores 2019-2020",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVpYQW00Znkzam5nbFd4cWRoYzRHd3gzdjRxWF9YZldXbHZmLW9HRE1yVVhjQUJ2T3IzRm5icUc3UmN2dU9QY0x0c3hEdk9kOE5JVkhSV2U3eGJ0UFdFODNFVE5XZElyYnpFdlJGZTJyWFZMdUduek9ZaVJTY1BPWjRPT2UzczB2cjd2Rm9nYWJ0d01tVTVrOE8xZW1zRkFDNFg2WElGYm5XajZ4SDRkeVlnaHU?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T20:33:20Z",
-      "summary": ""
-    },
-    {
-      "id": "7907e79da2c1",
-      "topic": "enterprise",
-      "title": "Mercyhurst Prep Boys' Varsity Soccer Schedule & Scores 2005-2006",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNWlCZnFqXzZMTE5OS2dSWjlSaU5ENDlpa3lHRHh3OHlpMEw1NVZUR2czUXhhaXVDZVlUbEZLSVRnOVpNNXo5dHVlTk1qd3FFOWlaMmkzV1Z6cjNyNWZMSUN1XzJmMkxXNUlyMFFfZkhUVUVoU1Z2dlFBdFBsWGNZbTFDZVFDNUlJdDFDZXNuQ0ZNenFwWk9JZlBRdDRobktiS0ZENWxlVzdRc3hqRjV0VUUta0h3QQ?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T20:31:27Z",
-      "summary": ""
-    },
-    {
-      "id": "c4d92d8e054e",
-      "topic": "enterprise",
-      "title": "Preston, W. Va. Girls' Varsity Basketball Schedule & Scores 2026-2027",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMG0wVGk2bkdxZ0xMbE9kVHRwT1FQd0VPbUdBVElEZXZMY1ZYcjlPRy1xM0FtLWRobjZUejJsNlFvcGlmMkMzQTFHcmlwMXRnWTRVdmR0aE9jcjRvNTRMZmJVeFBybUhsajFsOTFfZVJyUDJCcG05VEdiT09wLUVEOHJ5aEthY2x1cFBBLWlJcjQySnJuZl96dlFHSk5EbkdHbXp1TndPVEhYdUN3VFhjOEMyZ3lkSTRUNnBDOTNn?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T20:07:54Z",
-      "summary": ""
-    },
-    {
-      "id": "e339bd859270",
-      "topic": "enterprise",
-      "title": "The Penguins claim Nick Blankenburg and place Ilya Solovyov on waivers",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYTdxbHAxR00tLWFOam1GbEt6bUNqNXFvSFhQckVCOE1JUmhrbkVuNEduSW5rXy1yN0lUbUczalo4ajNFaUNua010Y2tZOG12T2tmMzdBUG5lbktkY3VHdTIzeEVDWTJBTzNPNmx5WW1ta2M5eFRjN1UwdkZlal9janVaVTNtU29ydk1RUGJNQWNwSWtJRWlkbmV2QlhpUEZ3cnRNWlZ3N1c1R1ZyNXp1VkNoQk9BTW5kcmJj?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T20:06:00Z",
-      "summary": ""
-    },
-    {
-      "id": "287482304746",
-      "topic": "enterprise",
-      "title": "Cumberland Valley Football Schedule & Scores 2010-2011",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbG9vUmFLdFRDT25Fc1VFVEszaTFWTXhzZm9zbXlvWGxNeTZ0bk9pRzZOMWdFbzRuOTRWWGNTdl8wc1k2bmFQNHlNLTZYRm0xb19mWUxNMmNWdTdaNXNTZHJqRUxLSjhZUW9CWlhPbm50dnhOOGlUT2tNSXhWdHgtWmxhbklqUkpQSGNxSVRsU2gwS1hoanYwRkY2eU8xcXZ1NHJyQ0ZqUGY?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T18:47:57Z",
-      "summary": ""
-    },
-    {
-      "id": "d1c70801a8de",
-      "topic": "enterprise",
-      "title": "Brockway Football Schedule & Scores 2010-2011",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEowcE5fU2hSdUxPRGphelFlNi1IWFVXaEZucXpxN204NTFicTB3MVg1RkdHdlFWcl9uZW1CRUdfNnpWN1BhR0UwSlkxUlc5Rkx3UWxQVGhrcGZ1c0FqSTlMQUpDOFhqR3BhZ2VDRU9XdmltZFluRHVDT2RkOHIxaHdaak9tTTlZSVlrb2t0X0hvT3VENFJ4SThpdFlEWmNCMnF1bmc5MDM?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T18:31:31Z",
-      "summary": ""
-    },
-    {
-      "id": "80326c7de23e",
-      "topic": "enterprise",
-      "title": "East Liverpool, Ohio Boys' Varsity Basketball Schedule & Scores 2019-2020",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSXVla0Nob0xKMmtJU3BOcGZjUDdaaXBBalE3blVZS2tKUHd1eDBheTdFOXVEcWhZeHptS29QZDFhZ3BSYzZNVTF0ejAwZTlHT09OUWJDNGJ2U3Mwdi1TQU9GZkxkcHJHSDg5V2hVY1Q1SFU2S0I4X0N4WjZnbmJUREdidTV6dEVPVm5HYU96aHpiTHpvek1XVHd3MU5vVmxib296MzM3cWduczQyX2ljdU93RndoRGpFMHdhVg?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T18:30:54Z",
-      "summary": ""
-    },
-    {
-      "id": "e6398c536876",
-      "topic": "enterprise",
-      "title": "Seneca Valley Boys' Varsity Basketball Schedule & Scores 2019-2020",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaFZRcVh6VGhtZEl1ZjZqU1VQLUJNZlhEM3NOV3dxWi1PMU9WdnpScHRJSWY4bUw5MGoxU09ObHdaaGg2ajNncWttX2llZXVjSkJ1MVNENG5SOWRpTnNHaUVfc2NjLVlTNnNCODVuVHctTVpQUkp0Zm9mQ2lCTWVKa2FQNjkxU0phblFGTDlMbURPYkExV0d5RzU0Ukh4QmhPajRWUnFNS0tvX3dwMGp0QjhjTU53dDZxbjYzeA?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T17:52:10Z",
-      "summary": ""
-    },
-    {
-      "id": "8bd00cf59c59",
-      "topic": "enterprise",
-      "title": "Latrobe Boys' Varsity Basketball Schedule & Scores 2019-2020",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZl93aF96YWY4YWY4QlcyTEp6dkxURTBqaVBUU3VrVW16eDZsdTYtTDExRzhnY1V6dkgxTm9jLW54T0hnZ0g2aUVsRldldERhUGlScHpQNUs4bHkyU2t1aWxRSVUwZkhCRTh0a3JJTlhBd0FZS0N6NmZjRnNrQ054VF80QnEyVG1zbTV3R2dDYVR5dzdoYkhQOWFGUHJfRGU1RlF6Mm5vS1lGRFRKNjBJeHhLWmwzMGU2U1NyZg?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T16:20:32Z",
-      "summary": ""
-    },
-    {
-      "id": "4185eca7338a",
-      "topic": "enterprise",
-      "title": "Mount Pleasant Boys' Varsity Baseball Schedule & Scores 2006-2007",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaW5CeGsybnFuX3B6d0VMRVBoNUoyYjVoU1JDQW1xMzZyMFBzRWlhUW9HRENpaTlsOEk2ZzNScGdHYzBzUmYxeXhhRHBGV0pEZjlvNi1iZTBKTlJKdE1qZ3NBdFR5RHFMQnJjZXRQNXRFWG9ZVnI0RWhDVTJ5cFNhU1IwYm96NjViLWFJekhudkJ0bEVRRlRMV2JtcFV3aG5vUldUNnhGU1RhNWVZdHY1alp0NWFmYjFU?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T13:51:26Z",
-      "summary": ""
-    },
-    {
-      "id": "3d3f31a9b352",
-      "topic": "enterprise",
-      "title": "Central Valley Boys' Varsity Basketball Schedule & Scores 2019-2020",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVm9HbkE0MHhMSDFMb09mR0FxU1lMTzNDaXVDMlZsX1FvcS1XRlNxbjVkejVNMFFhemtldU13WDNaV203WThockRQTlVzTlVDem9uRXoxWnc1SEhTakdwa3ZqNkt2RjV5d2RqZDdqT0NsOXpwcUN6eXZobWxxbVdNek5EM1lrN0hWdmRCM1FiaUtVRU9Rc2JEMWt2cXBEU3R2MmRKSjJNQVdxaERKcms0TWNtYUJvRHBjTWR4VA?oc=5",
-      "source": "Pittsburgh Post-Gazette",
-      "published": "2026-12-19T12:53:12Z",
       "summary": ""
     },
     {
@@ -2096,24 +2096,6 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zcHVSMFViaTMtRHhhS3FTV2RCYVJkRUFUb3RiU0FjVWxkZHo5RElfMF9FNUdoNFM4cEI2d0lMVzltOGljX2pqUVVQTkhJalU0ak9iNWRVbkp5MExGcmgyQk5pcU8yYW5QazhFbWVlc0VUenNkUTEwTDdmd2xMUjQ?oc=5",
       "source": "HUB-4.COM",
       "published": "2026-12-13T00:31:40Z",
-      "summary": ""
-    },
-    {
-      "id": "62015dbd5e96",
-      "topic": "territory",
-      "title": "Mawsley Machinery expands Manitou territory",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWxxSnAtV3ZzTzlBS1NRZWU2djFxX29kaGhsQWFOQ3FHdndFXzFZYTZnU2xSbmgwUmluMHN6Q2NxRnVvVU03SVZyZThsM3dwc3VlejJXU1FwR2ZlZjVFYV96NEx6R2MzTmRxMWc1V3AtaFhNXzhMY3h5LW5jQVVlM3BSZUVsY0VQREE?oc=5",
-      "source": "megaproject.com",
-      "published": "2026-12-12T08:00:00Z",
-      "summary": ""
-    },
-    {
-      "id": "75be44dd57c0",
-      "topic": "executive",
-      "title": "Rent the Runway adds another Nordstrom alum to its C-suite",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT2hOSUJMZHNseDZxRG8tMVVXQ3VSMDlZUUNIcGFXM1RGRkdEc0hNSW16bWtQNkpaOVJkRFdhYUZhM1BCNjY3dnVIRFJaQ1REb0ZzRXJxUVJCVjlTWl9yNlZGMVJocDZwbWJWZDd1QUdua2VnSklpdWk0ZTc5c1lhWllpN2FFQnY4LVNFTzlJN3AzZUdSWnJjYkRSSHJnZlJoUVdncEw0Y2Z1X20tV1NjUW9XVVJ5eGs?oc=5",
-      "source": "Retail Dive",
-      "published": "2026-12-11T16:31:43Z",
       "summary": ""
     }
   ],
